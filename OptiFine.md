@@ -1,4 +1,6 @@
-All names can have extra text added to it
+# Custom Item Textures (CIT)
+
+The names only require the text below and can be added onto
 
 * Golden Totem of Undying - "Golden Totem"
 * Ruby Emeralds - "Ruby"
