@@ -1,1 +1,1 @@
-Welcome to the FixedInconsistencies wiki!
+Welcome to the Stormilla wiki!
