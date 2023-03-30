@@ -1,0 +1,3 @@
+They'll be written here as they're discovered... There's a lot so if you're bored, have a look!
+
+* Hidden QR Code - One of the splashes has a message with part of it being obfuscated saying, "Nothing to see here... (Birch Sign)". You can find out it says birch sign by looking in the splashes text file. From there you look at the file itself and you can find a QR code at the lowest transparency level before being invisible. The code takes you... [somewhere](https://www.youtube.com/watch?v=dQw4w9WgXcQ). [Discovered March 31, 2022](https://www.planetminecraft.com/texture-pack/fixed-inconsistencies/comment/9954460/#reply_9954460)
