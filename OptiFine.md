@@ -14,6 +14,3 @@ Custom names on the left and description on the right (ONLY name tags are case s
 
 ### Armor
 * nvs or invisible - Makes armor invisible so you can see your skin
-
-### Carved Pumpkin
-* Scar's Hat or Jellie Surprise - Changes the carved pumpkin to Scar's hat from season 8 of Hermitcraft
