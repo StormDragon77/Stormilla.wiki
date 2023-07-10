@@ -1,5 +1,3 @@
-# Custom Named Textures
-
 These are textures that appear by renaming an item or using a nametag on an entity.
 
 Custom names on the left and description on the right (SOME name tags are case sensitive, some must be the EXACT name as written here. You will be able to tell if the name is correct in game if the item texture changes in the anvil. This currently only doesn't apply to pride bees which will get name tag textures later.)
@@ -28,4 +26,4 @@ Custom names on the left and description on the right (SOME name tags are case s
 </details>
 
 ### Armor
-* nvs or invisible - Makes armor invisible so you can see your skin
+* nvs, invisible - Makes armor invisible so you can see your skin
