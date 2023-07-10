@@ -40,7 +40,7 @@ Things that have been renamed in game.
 * Smithing Table used -> Smithing Table clings
 * Stonecutter used -> Stonecutter cuts
 * (Iron) Trapdoor opens/closes -> Trapdoor creaks (Iron trapdoor for some reason has it's own subtitle, generic trapdoor can't specify when opened or closed)
-* Wolf pants -> Wolf Barks
+* Wolf pants -> Wolf barks
 
 ### New Gamerule Descriptions
 * Disable Elytra Movement Check - Disables anti-cheat measure against fly hacking to make elytra movement smoother and prevent rubberbanding
