@@ -17,7 +17,7 @@ Things that have been renamed in game.
 * Arrow of _____ -> _____ Arrow
 * Bottle o' Enchanting -> Experience Bottle
 * Beetroot Soup -> Beetroot Stew
-* Bucket of _____ => _____ Bucket
+* Bucket of _____ -> _____ Bucket
 * Carrot/Warped Fungus on a Stick -> Carrot/Warped Fungus on a Rod
 * Eye of Ender -> Ender Eye
 * Nether Quartz -> Quartz
