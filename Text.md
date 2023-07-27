@@ -5,7 +5,7 @@ Things that have been renamed in game.
 * Daylight Detector -> Daylight Sensor
 * Nether Sprouts -> Warped Sprouts
 * Nether Wart -> Crimson Wart
-* Wood Blocks (6 sided logs) -> Full Log Blocks**
+* Wood Blocks (6 sided logs) -> Full Logs**
 
 # Entities
 * Minecart/Boat with Chest -> Chest Minecart/Boat (Applies to other minecarts)
