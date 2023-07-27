@@ -31,7 +31,7 @@ Things that have been renamed in game.
 * Gold/Orange = Potential Danger
 * Dark Red = Danger
 
-**Text Changes**
+**Text Changes** (parenthesis = additional context added in wiki, not present in game)
 * Anvil lands -> Anvil crashes
 * Anvil used -> Anvil clangs
 * Dispensed item -> Dispensed
@@ -39,6 +39,7 @@ Things that have been renamed in game.
 * Enchanting Table used -> Enchanting Table enchants
 * Fish captured -> Fish scooped
 * Grindstone used -> Grindstone grinds
+* Hoglin/Zoglin growls angrily -> Hoglin/Zoglin snarls
 * Lever clicks -> Lever flicks
 * Llama is decorated -> Llama gets swag (The technical name for it is "subtitles.entity.llama.swag" lol)
 * Portal noise fades -> Portal Woosh fades
