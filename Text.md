@@ -5,7 +5,7 @@ Things that have been renamed in game.
 * Daylight Detector -> Daylight Sensor
 * Nether Sprouts -> Warped Sprouts
 * Nether Wart -> Crimson Wart
-* Wood Blocks (6 sided logs) -> Full Log Blocks
+* Wood Blocks (6 sided logs) -> Full Log Blocks**
 
 ### Entities
 * Minecart/Boat with Chest -> Chest Minecart/Boat (Applies to other minecarts)
@@ -44,6 +44,7 @@ Things that have been renamed in game.
 * Portal noise fades -> Portal Woosh fades
 * Portal noise intensifies -> Portal Woosh intensifies
 * (Respawn Anchor) Portal wooshes -> Respawn Anchor wooshes
+* Shulker (Box) opens/closes -> Shulker Box opens/closes**
 * Smithing Table used -> Smithing Table clinks
 * Stonecutter used -> Stonecutter cuts
 * (Iron) Trapdoor opens/closes -> Trapdoor creaks (Iron trapdoor for some reason has it's own subtitle, generic trapdoor can't specify when opened or closed)
