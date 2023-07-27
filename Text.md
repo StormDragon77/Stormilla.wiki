@@ -3,15 +3,12 @@ Things that have been renamed in game.
 ### Blocks
 * Block of _____ -> _____ Block
 * Daylight Detector -> Daylight Sensor
-* Heavy Weighted Pressure Plate -> Heavy Iron Pressure Plate
-* Light Weighted Pressure Plate -> Light Gold Pressure Plate
 * Nether Sprouts -> Warped Sprouts
 * Nether Wart -> Crimson Wart
-* Wood Blocks (6 sided logs) -> Bole Blocks
+* Wood Blocks (6 sided logs) -> Full Log Blocks
 
 ### Entities
 * Minecart/Boat with Chest -> Chest Minecart/Boat (Applies to other minecarts)
-* Zoglin -> Zombified Hoglin
 
 ### Items
 * Arrow of _____ -> _____ Arrow
@@ -25,6 +22,16 @@ Things that have been renamed in game.
 * Steak -> Cooked Beef
 
 ### Subtitles
+**Color Codes**\**
+* Green = Passive Mob
+* Yellow = Neutral Mob
+* Red = Hostile Mob
+* Purple = Boss/Mini Boss
+* Dark Green = Positive Event
+* Gold/Orange = Potential Danger
+* Dark Red = Danger
+
+**Text Changes**
 * Anvil lands -> Anvil crashes
 * Anvil used -> Anvil clangs
 * Dispensed item -> Dispensed
@@ -37,7 +44,7 @@ Things that have been renamed in game.
 * Portal noise fades -> Portal Woosh fades
 * Portal noise intensifies -> Portal Woosh intensifies
 * (Respawn Anchor) Portal wooshes -> Respawn Anchor wooshes
-* Smithing Table used -> Smithing Table clings
+* Smithing Table used -> Smithing Table clinks
 * Stonecutter used -> Stonecutter cuts
 * (Iron) Trapdoor opens/closes -> Trapdoor creaks (Iron trapdoor for some reason has it's own subtitle, generic trapdoor can't specify when opened or closed)
 * Wolf pants -> Wolf barks
