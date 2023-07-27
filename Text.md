@@ -1,16 +1,16 @@
 Things that have been renamed in game.
 
-### Blocks
+# Blocks
 * Block of _____ -> _____ Block
 * Daylight Detector -> Daylight Sensor
 * Nether Sprouts -> Warped Sprouts
 * Nether Wart -> Crimson Wart
 * Wood Blocks (6 sided logs) -> Full Log Blocks**
 
-### Entities
+# Entities
 * Minecart/Boat with Chest -> Chest Minecart/Boat (Applies to other minecarts)
 
-### Items
+# Items
 * Arrow of _____ -> _____ Arrow
 * Bottle o' Enchanting -> Experience Bottle
 * Beetroot Soup -> Beetroot Stew
@@ -21,8 +21,8 @@ Things that have been renamed in game.
 * Potion of _____ -> _____ Potion
 * Steak -> Cooked Beef
 
-### Subtitles
-**Color Codes**\**
+# Subtitles
+## Color Codes**
 * Green = Passive Mob
 * Yellow = Neutral Mob
 * Red = Hostile Mob
@@ -31,7 +31,7 @@ Things that have been renamed in game.
 * Gold/Orange = Potential Danger
 * Dark Red = Danger
 
-**Text Changes** (parenthesis = additional context added in wiki, not present in game)
+## Text Changes
 * Anvil lands -> Anvil crashes
 * Anvil used -> Anvil clangs
 * Dispensed item -> Dispensed
@@ -51,7 +51,7 @@ Things that have been renamed in game.
 * (Iron) Trapdoor opens/closes -> Trapdoor creaks (Iron trapdoor for some reason has it's own subtitle, generic trapdoor can't specify when opened or closed)
 * Wolf pants -> Wolf barks
 
-### New Gamerule Descriptions
+# New Gamerule Descriptions
 * Disable Elytra Movement Check - Disables anti-cheat measure against fly hacking to make elytra movement smoother and prevent rubberbanding
 * Fire Tick - Allows fire to spread and dissipate
 * Insomnia - When enabled, phantoms will spawn over a player who has not slept in 3 or more days
@@ -59,6 +59,6 @@ Things that have been renamed in game.
 * Random Tick Speed - Changes speed of plant growth, fire spreading, etc.
 * Spawn Radius - World spawn's radius around a singular coordinate in which players will spawn in when spawn is not set
 
-### Misc
+# Misc
 * Advancement: The Parrots and the Bats -> The Parrots and the Bees
 * (US only) Cancelled -> Canceled
