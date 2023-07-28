@@ -1,9 +1,142 @@
-# WIP!
+General Note: palettes of specific materials have been made more consistent
 
-### Equipment
+# Equipment
+* Arrow given flint tip and border**
+* Banner pattern items give unique textures
+* Bow's string made more like crossbows, when pulled back the arrow now has a feather
+* Broken elytra made more consistent to regular elytra
+* Bundle is now brown and rope is lead colored
+* Carrot on carrot on a stick changed to look carrot-like
+* Clock given more naturally colored sky and celestial bodies
+* Crossbow colored like dark oak, loaded crossbow's arrow now has the feather
+* Diamond, gold, iron tools and armor given palettes more like ingredient items
+* Enchanted book given new purple texture with recolored strap
+* Ender pearl made purple
+* Experience bottle palette changed and bottle looks like regular splash bottle
+* Eye of ender made purple with a bluish center
+* Firework given new texture which is diagonal and has a border**
+* Fishing rod's bobber made more accurate to entity
+* Helmets made more square and given nose guards on textures that have one
+* Invisible armor gains a mirror icon in the top left*
+* Knowledge book given new texture with bookmark
+* Lead made the same color as lead knot
+* Map changed to scroll. Rolled up when unused, unrolled when filled
+* Name tag is now blank and gains text when renamed*
+* Name tags change texture for easter egg names*
+* Netherite armor looks more like it does on the player
+* Saddles made brown
+* Spectral arrow's palette changed, given border and emissive
+* Spyglass given copper and amethyst colors
+* Tipped arrows have animated effect particles in texture, given border and emissive
+* Totem of undying tweaked
+* Turtle helmet given straps like the entity texture has
+* Warped fungus on a stick's rod changed to warped bark
+* Wooden tools given oak palette
+* Writable books given new texture with a vile of ink
+* Written books given new texture
 
-### Food
+# Consumables
+* Apple and golden apple tweaked
+* Beetroot given leaves, particle lacks leaves
+* Cake made square shaped
+* Chorus fruit and popped chorus fruit given a consistent palette
+* Cooked porkchop given new texture that is more orangey
+* Cookie made flatter and light brown instead of orange
+* Dragon breath tweaked
+* Dragon egg given animated 2D sprite
+* Dried kelp changed to green
+* Enchanted golden apple given it's own particle
+* Fish particles lack head and fins
+* Glow berries' leaves changed to look more like the ones on the block, particles lack leaves
+* Melon slice reshaded with new palette, particle lacks green bit
+* Milk bucket changed to a more creamy color
+* Potions given emissives
+* Stew's particles exclude bowl
 
-### Ingredients
+# Ingredients
+* Blaze powder reshaded with new palette
+* Blaze rod given new texture that matches blaze's rod on entity
+* Bonemeal palette made more similar to bone
+* Book given new texture
+* Disc fragment changed
+* Dyes with the circular texture given unique textures, dyes with outdated colors are updated
+* Egg made more orangey
+* Fire charge palette changed
+* Firework star given new texture**
+* Glistering melon reshaded with new palette
+* Glowstone given unique texture
+* Gunpowder given unique texture
+* Iron nugget changed to sideways gold nugget with iron palette
+* Leather made brown
+* Magma cream recolored
+* Netherwart given new texture, looks like a clump of the crop
+* Paper given new palette
+* Phantom membrane no longer has the oversaturated border
+* Prismarine shard now changes color like the block does
+* Redstone dust given unique texture that looks similar to block
+* Scute reshaded**
+* Sea pickle given border
+* Stick given oak log palette and made more natural looking
+* Sugar given unique texture like sugar cubes
 
-### Misc
+# Foliage
+* Bamboo reshaded and given a border
+* Beetroot seeds changed
+* Big dripleaf given a 2D sprite
+* Jungle leaves now have the fruit parts remain yellow
+* Kelp border tweaked
+* Lily pad changed
+* Melon seeds tweaked
+* Pumpkin seeds tweaked
+* Small dripleaf given 2D sprite
+* Sugar cane tweaked
+* Sweet berries given particle that lacks leaves and stick
+* Torchflower seeds tweaked
+* Wheat seeds changed to yellow
+
+# Blocks
+* Barrier reshaded with new palette
+* Beds changed to flat 2D sprites
+* Bell item no longer has the stick
+* Brewing stand looks more accurate to block
+* Buttons given item textures
+* Cauldron changed to 3D item
+* Campfires and soul campfires are animated and emissive
+* Chains given a better texture that is circular
+* Conduit given 2D texture
+* Doors given completely new textures
+* Enchanting table given a closed book, book is purple with cit*
+* End rods given diagonal item
+* Flower pot made more square and reshaded
+* Glow item frames changed to match block changes
+* Hanging signs made more consistent, palettes changed
+* Hopper changed to a 3D item
+* Infested stone blocks now have a silverfish icon over them
+* Iron bars changed to not fill entire slot in inventory
+* Item frames given new texture, made more square
+* Lanterns and soul lanterns are animated and emissive
+* Lever looks more like the block
+* Light block reshaded, icons have minor tweak to text
+* Lightning rod given 2D sprite
+* Painting changed to a square shape, paintings with a predetermined variant show that variant as it's sprite*
+* Repeater and comparator are more accurate to their blocks
+* Signs made more consistent, palettes changed, crimson and warped sign's posts are animated and emissive
+* Sniffer egg now faces the other direction like all other diagonal items
+* Stained glass panes given new texture to not fill entire slot in inventory
+* Stonecutter given 2D animated sprite
+* Structure void reshaded with new palette
+* Torches, soul torches and redstone torches have a diagonal 2D sprite
+* Trapdoors given 2D sprites
+* Tripwire hook looks more accurate to block
+* Waxed copper blocks now have a honeycomb icon over them
+
+# Misc
+* Armor stand palette changed
+* Axolotl bucket now have unique textures so you can tell what color it is*
+* Boats and chest boats given new textures that are more square
+* Disc shading made consistent and many center parts have been recolored
+* End crystal item made more slanted instead of straight
+* Frogspawn given better item texture
+* Minecarts and variants palettes changed
+* Spawn eggs all given unique textures that look like the mobs
+* Tropical fish and pufferfish bucket given warm ocean water color
