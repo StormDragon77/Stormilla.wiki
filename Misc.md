@@ -27,9 +27,9 @@
 
 # Sky/Weather
 * End sky changed to starry sky
-* Moon made circular
+* Moon made circular, glow made smoother to match sky gradients
 * Rain and snow are clearer
-* Sun made circular and smaller to match moon size
+* Sun made circular and smaller to match moon size, glow made smoother to match sky gradients
 
 # Overlays
 * Entity shadow is now lower resolution
