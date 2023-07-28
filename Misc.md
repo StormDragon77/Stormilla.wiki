@@ -1,9 +1,39 @@
-# WIP!
+# Particles
+* Bubble particles have a new palette
+* Effect particles are translucent
+* Enchanting table particles are purple
+* Flame, lava and angry particles have new palettes
+* Heart and damage particles are like the hud hearts
+* Nautilus particle changed to a single white pixel
+* Portal, ender chest and enderman particles changed to a single purple pixel
+* Soul fire and soul particles have new palette
+* Splash particles recolored
+* Spore blossom particles use a new texture
 
-### Particles
+# Effect Icons
+* Bad omen's axes recolored
+* Darkness has a light border for better visibility
+* Fire resistance has a new palette on the fire part
+* Haste has a new palette
+* Health boost looks like hud hearts
+* Hunger looks like hunger effect hud hunger haunch
+* Instant damage/health looks like hud heart
+* Invisibility given new palette
+* Regeneration looks like hud heart
+* Saturation looks like full hud hunger haunch
+* Slow falling uses feather item's palette
+* Strength and weakness changed to match iron sword changed
+* Wither changed to black skull with light border for better visibility
 
-### Effect Icons
+# Sky/Weather
+* End sky changed to starry sky
+* Moon made circular
+* Rain and snow are clearer
+* Sun made circular and smaller to match moon size
 
-### Sky/Weather
-
-### Overlays
+# Overlays
+* Entity shadow is now lower resolution
+* Nausea screen overlay made smoother
+* Pumpkin blur is now dark orange
+* Spyglass scope uses new palette
+* Underwater overlay is clearer
