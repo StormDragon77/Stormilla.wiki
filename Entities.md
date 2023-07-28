@@ -1,9 +1,71 @@
-# WIP!
+# Passive
+* Bat is pixel consistent
+* Cat's eyes are all consistent now, tuxedo cat has actual shading in black areas of fur
+* Chicken given tail, smaller beak and comb (the red thing on head), baby chickens are chicks*
+* Cow spots no longer abruptly end at edge of faces, babies no longer have horns*
+* Donkey's, mule's, llama's chests changed to bag
+* Horse's black dots pattern changed to not be on legs
+* Mooshroom spots changes to pink
+* Parrots have new textures
+* Pigs now have piglin ears*
+* Saddles of all rideable mobs changed to brown
+* Sheep have entire wool texture colored*
+* Snow golem's arms and pumpkin head are pixel consistent
+* Squids now have a more glow squid-like texture
+* Wandering trader fixed having 2 hoods, shading is less contrasty
 
-### Passive
+# Neutral
+* Iron golem is now white with poppies growing on it's vines
+* Piglins that are babies don't have tusks* eyes are emissive*
+* Pufferfish at medium and large sizes now have the tail the small one has
+* Wolf given new texture with gray back and white underside. <details><summary>Has 3 other variants</summary>Wolves can spawn in forests, taigas, snowy taigas, groves, old growth taigas<br />Gray spawns most in taigas and forests, does not spawn in snowy taigas<br />Brown spawns most in old growth taigas, does not spawn in groves or snowy taigas<br />White spawns most in groves and snowy taigas, does not spawn in forests or old growth taigas<br />Black is very rare, does not spawn in groves or snowy taigas</details>
+* Zombified piglin's skin color changed to piglin's and wear torn piglin clothes, sometimes spawns with torn brute's clothes
 
-### Neutral
+# Hostile
+* Blaze given new palette and bottom of rods fixed
+* Cave spiders have green eyes*
+* Creepers have a new texture inspired by promotional art
+* Elder guardian is pixel consistent, eyes are emissive*
+* Endermite looks more like a mite or beetle, has pincers and legs*
+* Ghast is pixel consistent
+* Guardian's eyes are emissive*
+* Hoglins that are babies don't have tusks
+* Illagers have their nose changed
+* Illusioner looks like how it does in Dungeons
+* Magma cubes that spawn in basalt deltas are blackstone colored*
+* Piglin brute's shield is on the outer layer of the skin
+* Shulkers given new texture
+* Silverfish looks more like a real silverfish, has antenna and legs*
+* Zombie villagers have black eyes like zombies
+* Vindicator's arm's have minor issues fixed
+* Warden's chest souls are animated
+* Wither is pixel consistent and spine is centered* spine looks more like a spine in texture
+* Zoglin's skin color changed to hoglin's
 
-### Hostile
+# Block Entities
+* Armor stand given custom texture instead of just pasting oak planks onto it
+* Banner base is dark oak colored
+* Beds have unique bottoms
+* Boats are more square*
+* Chests give spruce planks appearance
+* Glow item frames are glow squid colored
+* Item frames are brown
+* Signs are pixel consistent and texture is a large plank of wood
+* Wither painting given a soulsand valley background
+* Zombie's clothes are torn up and colors are faded and dark
 
-### Block Entities
+# Misc
+* Armor trims palettes tweaked
+* Arrows have their tips tweaked, all variants match item changes
+* Beacon beam is pixel consistent
+* Dragon fireball matches bedrock and is pixel consistent
+* Elytra side fixed stretching
+* Enchanting table book looks more like book item, enchanting book is purple and lectern is red*
+* End crystal is now a purple orb that looks similar to sea lanterns
+* Experience orbs are pixel consistent
+* Fishing bobber is iron colored
+* Guardian beam is pixel consistent
+* Minecart given new palette to look shiny, minecarts with blocks in them are pixel consistent*
+* Netherite leggings and all other armor pieces given consistent palette
+* Shield banner patterns have been improved, colored like spruce wood
+* Trident riptide texture now matches bedrock's
