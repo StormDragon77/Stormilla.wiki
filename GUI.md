@@ -1,7 +1,36 @@
-# WIP!
+# HUD/Hotbar
+* Absorption hearts are golden
+* Armor icons use new iron palette and reshaded
+* Attack indicator is updated
+* Bubble particles recolored
+* Connection bars have different colors for different connection levels
+* Crosshair is centered now
+* Experience bar and horse bar is reshaded and has a new palette
+* Hearts are reshaded
+* Hotbar is updated
+* Hunger haunches have new palettes
+* Posion hearts look goopy and are more green
+* Spectator hotbar icons updated
+* Wither hearts look skull-like and are a bit easier to see
 
-### HUD/Hotbar
+# In Game Interfaces
+* Anvil hammer icon palette changed
+* Delete icon in creative inventory is a trash can
+* Experience orbs in enchanting table changed
+* Highlighted button inconsistencies fixed
+* Icons added to blast furnace, dispenser/dropper, furnace, hopper, smoker, stonecutter
+* Inventories have shelf slots
+* Player slot in inventory now has a texture
+* Recipe book crafting table and furnace icons look better
+* Recipe book icon is updated
+* Recipe book items you can craft are outlined green instead of white
+* Scroll bar changed
+* Smithing hammer icon palette changed
+* Toasts icons updated
 
-### In Game Interfaces
-
-### Menus
+# Menus
+* Arrows in multiplayer, singleplayer and resource pack screens are pixel consistent
+* Dirt options background updated
+* Highlighted buttons inconsistencies fixed
+* Menu buttons shadows tweaked
+* Stats icons updated
