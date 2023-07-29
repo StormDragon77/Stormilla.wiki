@@ -39,18 +39,20 @@ General Note: palettes of specific materials have been made more consistent
 * Cobweb is translucent*
 * Composter given dirty acacia palette
 * Crafting table has a better bottom texture
-* Dispensers and droppers have better bottom textures
+* Dispensers and droppers have better bottom textures, dropper's mouth uses vertical version for horizontal
 * Doors have better side textures and lighting fix on right doors
 * End portal frames are purple
 * Farmland has new textures for different moisture levels, has side textures
-* Flower pots given new texture, cactus pot's bottom fixed
+* Flower pots given new texture, empty has no dirt, dirt changes depending on plant
 * Furnace, smoker and blast furnace have better bottom textures
 * Iron bars are 3D, have a symmetrical design and are shiner
 * Jukebox changed to a vinyl player with animated playing texture, playing texture has variations
 * Lever has unique base texture with a slot for stick, stick is jungle log colored
 * Lit candles have some of their textures tweaked
-* Loom top fixed, is darker
+* Lightning rod hit by lightning has a texture rather than pure white
+* Loom is darker and has better bottom texture
 * Noteblock is spruce colored
+* Piston model changed to bedrock's
 * Potted plants Lighting fixed**
 * Powered rail is fully gold
 * Pressure plates have unique textures instead of pasting the block texture onto them
@@ -59,6 +61,7 @@ General Note: palettes of specific materials have been made more consistent
 * Shulker box has a darker bottom to match variants, new textures for all colors
 * Smithing table is mangrove and anvil colored and has better side shading
 * Stonecutter wood parts use spruce log colors
+* String is pixel consistent
 * Torches look likes sconces now, applies to other torches
 * Trapdoors have better side textures and lighting fix in different orientations
 * Tripwire hook is pixel consistent
@@ -104,7 +107,7 @@ General Note: palettes of specific materials have been made more consistent
 * Polished, quartz and sandstone double slabs and bottom slabs have textures like smooth stone double slab
 * Polished, sandstone and large brick walls have better textures**
 * Polished stairs and sandstone stairs have better textures
-* Prismarine bricks change color like prismarine
+* Prismarine bricks change color like prismarine and tile better
 * Redstone ore has an off texture
 * Smooth stone side given highlight
 
