@@ -43,7 +43,7 @@
 * Zoglin's skin color changed to hoglin's
 
 # Block Entities
-* Armor stand given custom texture instead of just pasting oak planks onto it
+* Armor stand given unique texture instead of just pasting oak planks onto it
 * Banner base is dark oak colored
 * Beds have unique bottoms
 * Boats are more square*
