@@ -27,7 +27,7 @@ General Note: palettes of specific materials have been made more consistent
 * Saddles made brown
 * Shield in item frames is centered
 * Spectral arrow's palette changed, given border and emissive
-* Spyglass given copper and amethyst colors
+* Spyglass given copper and amethyst colors, fixed z-fighting issue
 * Tipped arrows have animated effect particles in texture, given border and emissive
 * Totem of undying tweaked
 * Turtle helmet given straps like the entity texture has
@@ -85,6 +85,7 @@ General Note: palettes of specific materials have been made more consistent
 * Bamboo reshaded and given a border
 * Beetroot seeds changed
 * Big dripleaf given a 2D sprite
+* Hanging roots fixed z-fighting issue
 * Jungle leaves now have the fruit parts remain yellow
 * Kelp border tweaked
 * Lily pad changed
