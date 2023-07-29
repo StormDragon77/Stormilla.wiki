@@ -25,6 +25,7 @@ General Note: palettes of specific materials have been made more consistent
 * Name tags change texture for easter egg names*
 * Netherite armor looks more like it does on the player
 * Saddles made brown
+* Shield in item frames is centered
 * Spectral arrow's palette changed, given border and emissive
 * Spyglass given copper and amethyst colors
 * Tipped arrows have animated effect particles in texture, given border and emissive
@@ -80,6 +81,7 @@ General Note: palettes of specific materials have been made more consistent
 * Sugar given unique texture like sugar cubes
 
 # Foliage
+* Azalea bushes are centered in the inventory
 * Bamboo reshaded and given a border
 * Beetroot seeds changed
 * Big dripleaf given a 2D sprite
@@ -119,8 +121,10 @@ General Note: palettes of specific materials have been made more consistent
 * Light block reshaded, icons have minor tweak to text
 * Lightning rod given 2D sprite
 * Painting changed to a square shape, paintings with a predetermined variant show that variant as it's sprite*
+* Pressure plate in the inventory are centered
 * Repeater and comparator are more accurate to their blocks
 * Signs made more consistent, palettes changed, crimson and warped sign's posts are animated and emissive
+* Slabs in the inventory are centered
 * Sniffer egg now faces the other direction like all other diagonal items
 * Stained glass panes given new texture to not fill entire slot in inventory
 * Stonecutter given 2D animated sprite
@@ -137,6 +141,7 @@ General Note: palettes of specific materials have been made more consistent
 * Disc shading made consistent and many center parts have been recolored
 * End crystal item made more slanted instead of straight
 * Frogspawn given better item texture
+* Heads face forward in inventory (except dragon)
 * Minecarts and variants palettes changed
 * Spawn eggs all given unique textures that look like the mobs
 * Tropical fish and pufferfish bucket given warm ocean water color
