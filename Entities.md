@@ -48,6 +48,7 @@
 * Beds have unique bottoms
 * Boats are more square*
 * Chests give spruce planks appearance
+* Ender chests are purple
 * Glow item frames are glow squid colored
 * Item frames are brown
 * Signs are pixel consistent and texture is a large plank of wood
