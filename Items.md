@@ -85,6 +85,7 @@ General Note: palettes of specific materials have been made more consistent
 * Bamboo reshaded and given a border
 * Beetroot seeds changed
 * Big dripleaf given a 2D sprite
+* Chorus plant item looks like how it actually is as a block
 * Hanging roots fixed z-fighting issue
 * Jungle leaves now have the fruit parts remain yellow
 * Kelp border tweaked
