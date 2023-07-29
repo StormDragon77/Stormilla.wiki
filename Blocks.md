@@ -91,6 +91,7 @@ General Note: palettes of specific materials have been made more consistent
 * Bedrock given a new texture looking like a natural, rough and thick rock**
 * Blackstone palette tweaked
 * Colored terracotta given updated textures like regular terracotta
+* Copper ore has variants, 2 rare variants spawn fully unoxidized and fully oxidized
 * Deepslate ores got custom tops like regular deepslate
 * Diamond ore given new texture based on original one
 * Diorite is smoother
@@ -107,13 +108,6 @@ General Note: palettes of specific materials have been made more consistent
 * Redstone ore has an off texture
 * Smooth stone side given highlight
 
-# Minerals
-* Gold block resembles one of the beta texture update gold blocks
-* Iron block has new palette
-* Iron door given new texture to look like a reinforced door
-* Iron trapdoor given new texture
-* Lapis blocks given palette more like raw material
-
 # Misc
 * Chain connection tweaked
 * Chiseled sandstone and red sandstone given extra symbols
@@ -122,6 +116,10 @@ General Note: palettes of specific materials have been made more consistent
 * Fire is colored like campfires and uses a much smaller palette, fixed z-fighting issue
 * Glass is translucent*
 * Glass panes have mirroring issue fixed
+* Iron door given new texture to look like a reinforced door
+* Iron trapdoor given new texture
+* Lapis blocks given palette more like raw material
+* Gold block resembles one of the beta texture update gold blocks
 * Mossy cobblestone and stone bricks use moss palette
 * Mushroom blocks tweaked, inside is more orange
 * Random rotation (on all sides) added for dirt, coarse dirt, smooth (red) sandstone, rooted dirt, gravel, (red) sand
