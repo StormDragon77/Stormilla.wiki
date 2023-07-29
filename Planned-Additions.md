@@ -20,3 +20,8 @@
 * More default skin zombies
 * Animate some particles
 * Give flat block items custom sprites
+* Fresh Animations compat addon
+* Camo creepers
+* Give all redstone components a powered texture
+* Piglin brutes looking more different from piglins
+* Improve items: buckets, bowls, string, horse armor, bottles, buttons, chain, feather, banner pattern, foods, lanterns
