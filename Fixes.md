@@ -1,30 +1,35 @@
 Some fixes include ones Mojang have decided they will not fix/add
 Still a little wip, need to find some of the other issues from the bug tracker
 
-# General
+# Texture Issues
 * https://bugs.mojang.com/browse/MC-94874 - Acacia sapling texture doesn't match acacia log color
-* https://bugs.mojang.com/browse/MC-201808 - Arrows are held awkwardly in the player's hand
 * https://bugs.mojang.com/browse/MC-221731 - Baby cows & mooshrooms having horns is inconsistent with baby goats
-* https://bugs.mojang.com/browse/MC-182383 - Blackstone walls use blackstone side texture on the top face
 * https://bugs.mojang.com/browse/MC-107951 - Cow skin is incorrectly done
 * https://bugs.mojang.com/browse/MC-257153 - End crystal item is off center
-* https://bugs.mojang.com/browse/MC-164679 - Ender dragon head clips into the camera when placing
 * https://bugs.mojang.com/browse/MC-181777 - Extinguished soul campfires look identical to extinguished normal campfires
 * https://bugs.mojang.com/browse/MC-241898 - filled_map_markings overlay texture is improperly centered
 * https://bugs.mojang.com/browse/MC-223528 - Helmet textures are inconsistent
-* https://bugs.mojang.com/browse/MC-182716 - Inconsistency with item models for walls and fences
 * https://bugs.mojang.com/browse/MC-213797 - Large dripleaf stem goes through itself
 * https://bugs.mojang.com/browse/MC-259696 - New Iron Door textures have a knob drawn on them, despite being unintuitive
-* https://bugs.mojang.com/browse/MC-236474 - Melon and pumpkin stems appear much darker than they should
-* https://bugs.mojang.com/browse/MC-214662 - Redstone torches on repeaters and comparators are shaded differently from normal redstone torches
-* https://bugs.mojang.com/browse/MC-137957 - Sandstone and red sandstone walls have side texture on the top and bottom faces
-* https://bugs.mojang.com/browse/MC-129826 - ["shade": false] is missing from potted cross models, resulting in most potted plants appearing darker than they should
-* https://bugs.mojang.com/browse/MC-234318 - Small dripleaf stems intersect its leaves
-* https://bugs.mojang.com/browse/MC-129108 - The back face of redstone torches and cacti do not render
+* https://bugs.mojang.com/browse/MC-144327 - The bottom face texture of a blaze's rods is the same as their top face texture
 * https://bugs.mojang.com/browse/MC-137583 - The sides of quartz, cut sandstone and red sandstone, and polished granite, diorite and andesite slabs appear cut off / double versions of these slabs look like normal blocks
 * https://bugs.mojang.com/browse/MC-178125 - Top texture of gilded blackstone is the same as the side textures
 * https://bugs.mojang.com/browse/MC-214692 - Tripwire when connected to tripwire hooks is not rendered translucent
 * https://bugs.mojang.com/browse/MC-209752 - Wandering Trader has two hoods
+
+# Model Issues
+* https://bugs.mojang.com/browse/MC-201808 - Arrows are held awkwardly in the player's hand
+* https://bugs.mojang.com/browse/MC-164679 - Ender dragon head clips into the camera when placing
+* https://bugs.mojang.com/browse/MC-182383 - Blackstone walls use blackstone side texture on the top face
+* https://bugs.mojang.com/browse/MC-109087 - Faces of some blocks are not at all culled when said face is hidden by a solid, opaque block
+* https://bugs.mojang.com/browse/MC-182716 - Inconsistency with item models for walls and fences
+* https://bugs.mojang.com/browse/MC-236474 - Melon and pumpkin stems appear much darker than they should
+* https://bugs.mojang.com/browse/MC-214662 - Redstone torches on repeaters and comparators are shaded differently from normal redstone torches
+* https://bugs.mojang.com/browse/MC-234318 - Small dripleaf stems intersect its leaves
+* https://bugs.mojang.com/browse/MC-137957 - Sandstone and red sandstone walls have side texture on the top and bottom faces
+* https://bugs.mojang.com/browse/MC-129826 - ["shade": false] is missing from potted cross models, resulting in most potted plants appearing darker than they should
+* https://bugs.mojang.com/browse/MC-262700 - Top and bottom faces of lightning rods are not culled by adjacent blocks
+* https://bugs.mojang.com/browse/MC-199238 - Unneeded faces and missing cullface in dragon egg model
 * https://bugs.mojang.com/browse/MC-194120 - Wither's rib cage is not in the center of its model
 
 # Outdated Assets
@@ -84,19 +89,18 @@ Still a little wip, need to find some of the other issues from the bug tracker
 * https://bugs.mojang.com/browse/MC-23035 - Nether brick and normal brick textures are not aligned
 * https://bugs.mojang.com/browse/MC-202839 - Netherite armor coloring inconsistency
 * https://bugs.mojang.com/browse/MC-257689 - Porkchops and cooked porkchops have inconsistent textures
-* https://bugs.mojang.com/browse/MC-260657 - There is a missing pixel on all variants of the crossbow texture
-* https://bugs.mojang.com/browse/MC-144327 - The bottom face texture of a blaze's rods is the same as their top face texture
+* https://bugs.mojang.com/browse/MC-250989 - The back faces of locks on Christmas double chests have no texture
 * https://bugs.mojang.com/browse/MC-198727 - The enchantment table book texture has missing pixels
+* https://bugs.mojang.com/browse/MC-260657 - There is a missing pixel on all variants of the crossbow texture
 * https://bugs.mojang.com/browse/MC-238242 - There is an unnecessary black pixel in the upper right corner of small potion UI icons in the inventory
 * https://bugs.mojang.com/browse/MC-178117 - Tiny inconsistency with quartz block/bricks textures
 * https://bugs.mojang.com/browse/MC-260538 - Two pixels in crafting table side textures have mismatching colors
 * https://bugs.mojang.com/browse/MC-264345 - Vindicator's sleeves are inconsistent
 
-# UV Issues and Culling
+# UV Issues
 * https://bugs.mojang.com/browse/MC-183421 - Bell texture is not 16x16
 * https://bugs.mojang.com/browse/MC-214078 - Big Dripleaf Stem's texture is stretched
 * https://bugs.mojang.com/browse/MC-111506 - Elytra has stretched texture on sides
-* https://bugs.mojang.com/browse/MC-109087 - Faces of some blocks are not at all culled when said face is hidden by a solid, opaque block
 * https://bugs.mojang.com/browse/MC-225819 - Glass pane textures are mirrored on the rear despite glass panes not being 2D
 * https://bugs.mojang.com/browse/MC-120417 - Incorrect dragon egg block model
 * https://bugs.mojang.com/browse/MC-250692 - Mud Bricks are incorrectly mirrored
@@ -105,8 +109,5 @@ Still a little wip, need to find some of the other issues from the bug tracker
 * https://bugs.mojang.com/browse/MC-194192 - Potted cactus bottom face different from regular flower pot bottom
 * https://bugs.mojang.com/browse/MC-224035 - Small Dripleaf's model is inconsistent
 * https://bugs.mojang.com/browse/MC-122701 - Sunflowers are stretched
-* https://bugs.mojang.com/browse/MC-250989 - The back faces of locks on Christmas double chests have no texture
 * https://bugs.mojang.com/browse/MC-262174 - The section of tripwire that is attached to a tripwire hook is stretched
-* https://bugs.mojang.com/browse/MC-262700 - Top and bottom faces of lightning rods are not culled by adjacent blocks
 * https://bugs.mojang.com/browse/MC-214694 - Tripwire which is part of a tripwire hook is not mirrored correctly from behind
-* https://bugs.mojang.com/browse/MC-199238 - Unneeded faces and missing cullface in dragon egg model
