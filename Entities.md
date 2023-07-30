@@ -37,6 +37,7 @@
 * Piglin brute's shield is on the outer layer of the skin
 * Shulkers given new texture, head now hovers up and down*
 * Silverfish looks more like a real silverfish, has antenna and legs*
+* Stray's necklace is diamond
 * Zombie villagers have black eyes like zombies
 * Vindicator's arm's have minor issues fixed
 * Warden's chest souls are animated
