@@ -36,4 +36,5 @@
 * Dirt options background updated
 * Highlighted buttons inconsistencies fixed
 * Menu buttons shadows tweaked
+* Realms news icon no longer has mixels
 * Stats icons updated
