@@ -50,8 +50,8 @@
 * Banner base is dark oak colored
 * Beds have unique bottoms and 3D pillows
 * Boats are more square*
-* Chests give spruce planks appearance, no longer clips into itself*, have updated Christmas texture
-* Ender chests are purple
+* Chests give spruce planks appearance, no longer clips into itself*, 3D when opened*, have updated Christmas texture
+* Ender chests are purple, 3D when opened*
 * Glow item frames are glow squid colored
 * Item frames are brown, empty parts of map have a map background, frame uses stripped birch instead of birch planks
 * Paintings have all received tweaks, uses spruce as it's frame
