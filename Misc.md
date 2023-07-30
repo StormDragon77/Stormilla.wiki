@@ -1,11 +1,14 @@
 # Particles
+* Break particles improved for shields, signs, end rods, torches, heads (except player), beds, lightning rods, cauldrons, brewing stands, hoppers, composters, chests, ender chests
 * Bubble particles have a new palette
+* Eating particles improved to remove parts you wouldn't eat including stews, foods with leaves, fish, melons
 * Effect particles are translucent
 * Enchanting table particles are purple
 * Flame, lava and angry particles have new palettes
 * Heart and damage particles are like the hud hearts
 * Nautilus particle changed to a single white pixel
 * Portal, ender chest and enderman particles changed to a single purple pixel
+* Slime's particles changed to slime block
 * Soul fire and soul particles have new palette
 * Splash particles recolored
 * Spore blossom particles use a new texture
