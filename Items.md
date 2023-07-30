@@ -1,10 +1,11 @@
 General Note: palettes of specific materials have been made more consistent
 
 # Equipment
-* Arrow given flint tip and border**
+* Arrow given flint tip and border**, held by the middle part in 3rd person
 * Banner pattern items give unique textures
 * Bow's string made more like crossbows, when pulled back the arrow now has a feather
 * Broken elytra made more consistent to regular elytra
+* Buckets centered
 * Bundle is now brown and rope is lead colored
 * Carrot on carrot on a stick changed to look carrot-like
 * Clock given more naturally colored sky and celestial bodies
@@ -19,17 +20,20 @@ General Note: palettes of specific materials have been made more consistent
 * Helmets made more square and given nose guards on textures that have one
 * Invisible armor gains a mirror icon in the top left*
 * Knowledge book given new texture with bookmark
+* Lava in buckets looks more like the block
 * Lead made the same color as lead knot
 * Map changed to scroll. Rolled up when unused, unrolled when filled
 * Name tag is now blank and gains text when renamed*
 * Name tags change texture for easter egg names*
 * Netherite armor looks more like it does on the player
 * Saddles made brown
-* Shield in item frames is centered
+* Shears tweaked
+* Shield is centered in item frames and on the ground, faces forward in inventory
 * Spectral arrow's palette changed, given border and emissive
 * Spyglass given copper and amethyst colors, fixed z-fighting issue
 * Tipped arrows have animated effect particles in texture, given border and emissive
 * Totem of undying tweaked
+* Trident item has new palette
 * Turtle helmet given straps like the entity texture has
 * Warped fungus on a stick's rod changed to warped bark
 * Wooden tools given oak palette
@@ -52,11 +56,12 @@ General Note: palettes of specific materials have been made more consistent
 * Melon slice reshaded with new palette, particle lacks green bit
 * Milk bucket changed to a more creamy color
 * Potions given emissives
-* Stew's particles exclude bowl
+* Stew's particles exclude bowl, all moved to same position
 
 # Ingredients
 * Blaze powder reshaded with new palette
-* Blaze rod given new texture that matches blaze's rod on entity
+* Blaze rod given new texture that matches blaze's rod on entity, held by the middle part in 3rd person
+* Bone held by the middle part in 3rd person
 * Bonemeal palette made more similar to bone
 * Book given new texture
 * Disc fragment changed
@@ -64,7 +69,8 @@ General Note: palettes of specific materials have been made more consistent
 * Egg made more orangey
 * Fire charge palette changed
 * Firework star given new texture**
-* Glistering melon reshaded with new palette
+* Glistering melon reshaded with new palette and mirrored
+* Glow ink sac posterized
 * Glowstone given unique texture
 * Gunpowder given unique texture
 * Iron nugget changed to sideways gold nugget with iron palette
@@ -93,12 +99,14 @@ General Note: palettes of specific materials have been made more consistent
 * Melon seeds tweaked
 * Pumpkin seeds tweaked
 * Small dripleaf given 2D sprite
+* Spore blossom given front facing 2D sprite
 * Sugar cane tweaked
 * Sweet berries given particle that lacks leaves and stick
 * Torchflower seeds tweaked
 * Wheat seeds changed to yellow
 
 # Blocks
+* Banner faces forward in inventory
 * Barrier reshaded with new palette
 * Beds changed to flat 2D sprites
 * Bell item no longer has the stick
@@ -106,10 +114,12 @@ General Note: palettes of specific materials have been made more consistent
 * Buttons given item textures
 * Cauldron changed to 3D item
 * Campfires and soul campfires are animated and emissive
+* Cartography table rotated so globe faces towards you
 * Chains given a better texture that is circular
 * Conduit given 2D texture
 * Doors given completely new textures
 * Enchanting table given a closed book, book is purple with cit*
+* End portal frame centered in inventory
 * End rods given diagonal item
 * Flower pot made more square and reshaded
 * Glow item frames changed to match block changes
@@ -117,8 +127,9 @@ General Note: palettes of specific materials have been made more consistent
 * Hopper changed to a 3D item
 * Infested stone blocks now have a silverfish icon over them
 * Iron bars changed to not fill entire slot in inventory
-* Item frames given new texture, made more square
-* Lanterns and soul lanterns are animated and emissive
+* Item frames given new texture, made more square, iron sword looks more like the item
+* Lanterns and soul lanterns are animated and emissive*, held by the chain in 3rd person
+* Lectern in inventory is now facing the same way as other blocks
 * Lever looks more like the block
 * Light block reshaded, icons have minor tweak to text
 * Lightning rod given 2D sprite
@@ -134,12 +145,15 @@ General Note: palettes of specific materials have been made more consistent
 * Torches, soul torches and redstone torches have a diagonal 2D sprite
 * Trapdoors given 2D sprites
 * Tripwire hook looks more accurate to block
+* Turtle egg tweaked
 * Waxed copper blocks now have a honeycomb icon over them
 
 # Misc
 * Armor stand palette changed
 * Axolotl bucket now have unique textures so you can tell what color it is*
+* Blocks in fox's mouth no longer stick out a bit on the left
 * Boats and chest boats given new textures that are more square
+* Disc 11 is more intact
 * Disc shading made consistent and many center parts have been recolored
 * End crystal item made more slanted instead of straight
 * Frogspawn given better item texture
