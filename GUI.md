@@ -15,7 +15,10 @@
 
 # In Game Interfaces
 * Anvil hammer icon palette changed
+* Beacon pyramid icons tweaked
+* Brewing stand blaze rod updated
 * Delete icon in creative inventory is a trash can
+* Empty armor icons updated, helmet slot changed to helmet outline, off hand shield shape changed
 * Experience orbs in enchanting table changed
 * Highlighted button inconsistencies fixed
 * Icons added to blast furnace, dispenser/dropper, furnace, hopper, smoker, stonecutter
