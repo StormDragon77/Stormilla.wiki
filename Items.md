@@ -157,6 +157,7 @@ General Note: palettes of specific materials have been made more consistent
 * Disc shading made consistent and many center parts have been recolored
 * End crystal item made more slanted instead of straight
 * Frogspawn given better item texture
+* Furnace, TNT and command block minecart's miscolored borders fixed
 * Heads face forward in inventory (except dragon)
 * Minecarts and variants palettes changed
 * Spawn eggs all given unique textures that look like the mobs
