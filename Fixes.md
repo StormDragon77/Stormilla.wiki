@@ -21,9 +21,12 @@ Still a little wip, need to find some of the other issues from the bug tracker
 * https://bugs.mojang.com/browse/MC-201808 - Arrows are held awkwardly in the player's hand
 * https://bugs.mojang.com/browse/MC-164679 - Ender dragon head clips into the camera when placing
 * https://bugs.mojang.com/browse/MC-182383 - Blackstone walls use blackstone side texture on the top face
+* https://bugs.mojang.com/browse/MC-172852 - Doors aren't affected by ambient occlusion/smooth lighting
 * https://bugs.mojang.com/browse/MC-109087 - Faces of some blocks are not at all culled when said face is hidden by a solid, opaque block
+* https://bugs.mojang.com/browse/MC-212160 - Glow item frames have different brightness on different positions
 * https://bugs.mojang.com/browse/MC-182716 - Inconsistency with item models for walls and fences
 * https://bugs.mojang.com/browse/MC-236474 - Melon and pumpkin stems appear much darker than they should
+* https://bugs.mojang.com/browse/MC-226453 - Potted Azalea is incorrectly shaded when smooth lighting is enabled
 * https://bugs.mojang.com/browse/MC-214662 - Redstone torches on repeaters and comparators are shaded differently from normal redstone torches
 * https://bugs.mojang.com/browse/MC-234318 - Small dripleaf stems intersect its leaves
 * https://bugs.mojang.com/browse/MC-137957 - Sandstone and red sandstone walls have side texture on the top and bottom faces
