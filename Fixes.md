@@ -1,17 +1,21 @@
 Some fixes include ones Mojang have decided they will not fix/add
+Still a little wip, need to find some of the other issues from the bug tracker
 
 # General
 * https://bugs.mojang.com/browse/MC-94874 - Acacia sapling texture doesn't match acacia log color
 * https://bugs.mojang.com/browse/MC-201808 - Arrows are held awkwardly in the player's hand
+* https://bugs.mojang.com/browse/MC-221731 - Baby cows & mooshrooms having horns is inconsistent with baby goats
 * https://bugs.mojang.com/browse/MC-182383 - Blackstone walls use blackstone side texture on the top face
 * https://bugs.mojang.com/browse/MC-107951 - Cow skin is incorrectly done
 * https://bugs.mojang.com/browse/MC-257153 - End crystal item is off center
 * https://bugs.mojang.com/browse/MC-164679 - Ender dragon head clips into the camera when placing
 * https://bugs.mojang.com/browse/MC-181777 - Extinguished soul campfires look identical to extinguished normal campfires
 * https://bugs.mojang.com/browse/MC-241898 - filled_map_markings overlay texture is improperly centered
+* https://bugs.mojang.com/browse/MC-223528 - Helmet textures are inconsistent
 * https://bugs.mojang.com/browse/MC-182716 - Inconsistency with item models for walls and fences
 * https://bugs.mojang.com/browse/MC-213797 - Large dripleaf stem goes through itself
 * https://bugs.mojang.com/browse/MC-259696 - New Iron Door textures have a knob drawn on them, despite being unintuitive
+* https://bugs.mojang.com/browse/MC-236474 - Melon and pumpkin stems appear much darker than they should
 * https://bugs.mojang.com/browse/MC-214662 - Redstone torches on repeaters and comparators are shaded differently from normal redstone torches
 * https://bugs.mojang.com/browse/MC-137957 - Sandstone and red sandstone walls have side texture on the top and bottom faces
 * https://bugs.mojang.com/browse/MC-129826 - ["shade": false] is missing from potted cross models, resulting in most potted plants appearing darker than they should
@@ -20,6 +24,7 @@ Some fixes include ones Mojang have decided they will not fix/add
 * https://bugs.mojang.com/browse/MC-137583 - The sides of quartz, cut sandstone and red sandstone, and polished granite, diorite and andesite slabs appear cut off / double versions of these slabs look like normal blocks
 * https://bugs.mojang.com/browse/MC-178125 - Top texture of gilded blackstone is the same as the side textures
 * https://bugs.mojang.com/browse/MC-214692 - Tripwire when connected to tripwire hooks is not rendered translucent
+* https://bugs.mojang.com/browse/MC-209752 - Wandering Trader has two hoods
 * https://bugs.mojang.com/browse/MC-194120 - Wither's rib cage is not in the center of its model
 
 # Outdated Assets
@@ -66,20 +71,24 @@ Some fixes include ones Mojang have decided they will not fix/add
 * https://bugs.mojang.com/browse/MC-228377 - Z-Fighting on the Enchantment Table when looked from a distance
 * https://bugs.mojang.com/browse/MC-28561 - Z-Fighting when a sign is placed on top of another sign
 
-# Minor Texture Issues
+# Tiny Texture Issues
 * https://bugs.mojang.com/browse/MC-245079 - Axes in bad omen icon have different color than iron axe item
 * https://bugs.mojang.com/browse/MC-222208 - Barrel Texture is off a pixel
 * https://bugs.mojang.com/browse/MC-261648 - Black (Tuxedo) Cat's texture has absolutely no shading
+* https://bugs.mojang.com/browse/MC-229831 - Enchanting Table's GUI has three pixels in the top-right corner that shouldn't be there
 * https://bugs.mojang.com/browse/MC-203405 - Hardcore absorption hearts are not visually different enough from normal absorption hearts
 * https://bugs.mojang.com/browse/MC-174561 - Hoe textures are still inconsistent
 * https://bugs.mojang.com/browse/MC-234118 - Lily pad texture coloring in inventory does not match its block
 * https://bugs.mojang.com/browse/MC-137913 - Oak sign item texture's text is brighter than that of the other signs
 * https://bugs.mojang.com/browse/MC-206315 - Loom texture has an incorrect colored pixel
+* https://bugs.mojang.com/browse/MC-23035 - Nether brick and normal brick textures are not aligned
 * https://bugs.mojang.com/browse/MC-202839 - Netherite armor coloring inconsistency
 * https://bugs.mojang.com/browse/MC-257689 - Porkchops and cooked porkchops have inconsistent textures
 * https://bugs.mojang.com/browse/MC-260657 - There is a missing pixel on all variants of the crossbow texture
 * https://bugs.mojang.com/browse/MC-144327 - The bottom face texture of a blaze's rods is the same as their top face texture
 * https://bugs.mojang.com/browse/MC-198727 - The enchantment table book texture has missing pixels
+* https://bugs.mojang.com/browse/MC-238242 - There is an unnecessary black pixel in the upper right corner of small potion UI icons in the inventory
+* https://bugs.mojang.com/browse/MC-178117 - Tiny inconsistency with quartz block/bricks textures
 * https://bugs.mojang.com/browse/MC-260538 - Two pixels in crafting table side textures have mismatching colors
 * https://bugs.mojang.com/browse/MC-264345 - Vindicator's sleeves are inconsistent
 
@@ -92,6 +101,7 @@ Some fixes include ones Mojang have decided they will not fix/add
 * https://bugs.mojang.com/browse/MC-120417 - Incorrect dragon egg block model
 * https://bugs.mojang.com/browse/MC-250692 - Mud Bricks are incorrectly mirrored
 * https://bugs.mojang.com/browse/MC-130026 - Parts of the pufferfish entity UV are wrong
+* https://bugs.mojang.com/browse/MC-187475 - Pixels of fire are slightly taller than they are wide
 * https://bugs.mojang.com/browse/MC-194192 - Potted cactus bottom face different from regular flower pot bottom
 * https://bugs.mojang.com/browse/MC-224035 - Small Dripleaf's model is inconsistent
 * https://bugs.mojang.com/browse/MC-122701 - Sunflowers are stretched
