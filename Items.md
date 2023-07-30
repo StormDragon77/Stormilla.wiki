@@ -159,6 +159,7 @@ General Note: palettes of specific materials have been made more consistent
 * Frogspawn given better item texture
 * Furnace, TNT and command block minecart's miscolored borders fixed
 * Heads face forward in inventory (except dragon)
+* Items no longer float in hand in 3rd person
 * Minecarts and variants palettes changed
 * Spawn eggs all given unique textures that look like the mobs
 * Tropical fish and pufferfish bucket given warm ocean water color
