@@ -1,4 +1,4 @@
-Some fixes include ones Mojang have decided they will not fix/add
+Some fixes include ones Mojang have decided they will not fix/add<br />
 Still a little wip, need to find some of the other issues from the bug tracker
 
 # Texture Issues
