@@ -43,11 +43,12 @@
 * Witch is pixel consistent
 * Wither is pixel consistent and spine is centered* spine looks more like a spine in texture
 * Zoglin's skin color changed to hoglin's
+* Zombie villager occupations: leatherworker, weaponsmith, mason, armorer now have gloves
 
 # Block Entities
 * Armor stand given unique texture instead of just pasting oak planks onto it
 * Banner base is dark oak colored
-* Beds have unique bottoms
+* Beds have unique bottoms and 3D pillows
 * Boats are more square*
 * Chests give spruce planks appearance, no longer clips into itself*, have updated Christmas texture
 * Ender chests are purple
@@ -67,11 +68,13 @@
 * Dragon fireball matches bedrock and is pixel consistent
 * Elytra side fixed stretching
 * Enchanting table book looks more like book item, enchanting book is purple and lectern is red*
-* End crystal is now a purple orb that looks similar to sea lanterns
+* End crystal is now a purple orb, glass color uses glass palette
 * Experience orbs are pixel consistent
 * Fishing bobber is iron colored
 * Guardian beam is pixel consistent
+* Iron horse armor matches palette of iron armor
 * Leather helmet has nose guard
+* Leather leggings are overalls
 * Minecart given new palette to look shiny, minecarts with blocks in them are pixel consistent*
 * Netherite leggings and all other armor pieces given consistent palette
 * Shield banner patterns have been improved, colored like spruce wood
