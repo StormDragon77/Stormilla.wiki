@@ -34,6 +34,6 @@
 # Overlays
 * Entity shadow is now lower resolution
 * Nausea screen overlay made smoother
-* Pumpkin blur is now dark orange
+* Pumpkin blur is now dark orange, mirrored to match what you would actually see looking out
 * Spyglass scope uses new palette
 * Underwater overlay is clearer
