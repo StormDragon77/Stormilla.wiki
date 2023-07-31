@@ -1,5 +1,4 @@
-Some fixes include ones Mojang have decided they will not fix/add<br />
-Still a little wip, need to find some of the other issues from the bug tracker
+Some fixes include ones Mojang have decided they will not fix/add
 
 # Texture Issues
 * https://bugs.mojang.com/browse/MC-94874 - Acacia sapling texture doesn't match acacia log color
@@ -7,10 +6,12 @@ Still a little wip, need to find some of the other issues from the bug tracker
 * https://bugs.mojang.com/browse/MC-107951 - Cow skin is incorrectly done
 * https://bugs.mojang.com/browse/MC-257153 - End crystal item is off center
 * https://bugs.mojang.com/browse/MC-181777 - Extinguished soul campfires look identical to extinguished normal campfires
+* https://bugs.mojang.com/browse/MC-262651 - Faces of certain "polished" stair block sides appear incorrectly cut off
 * https://bugs.mojang.com/browse/MC-241898 - filled_map_markings overlay texture is improperly centered
 * https://bugs.mojang.com/browse/MC-223528 - Helmet textures are inconsistent
 * https://bugs.mojang.com/browse/MC-213797 - Large dripleaf stem goes through itself
 * https://bugs.mojang.com/browse/MC-259696 - New Iron Door textures have a knob drawn on them, despite being unintuitive
+* https://bugs.mojang.com/browse/MC-178118 - Smooth stone slab side texture is shiny, but top texture/smooth stone block is not
 * https://bugs.mojang.com/browse/MC-144327 - The bottom face texture of a blaze's rods is the same as their top face texture
 * https://bugs.mojang.com/browse/MC-137583 - The sides of quartz, cut sandstone and red sandstone, and polished granite, diorite and andesite slabs appear cut off / double versions of these slabs look like normal blocks
 * https://bugs.mojang.com/browse/MC-178125 - Top texture of gilded blackstone is the same as the side textures
@@ -57,15 +58,19 @@ Still a little wip, need to find some of the other issues from the bug tracker
 
 # Z-Fighting
 * https://bugs.mojang.com/browse/MC-193650 - Bottom of panda's head/neck has z fighting
+* https://bugs.mojang.com/browse/MC-7855 - Enchantment table book experiences Z-Fighting when looked at from far away
 * https://bugs.mojang.com/browse/MC-192420 - Iron bars Z-fight on the bottom and top
+* https://bugs.mojang.com/browse/MC-123221 - Item frames / glow item frames placed on the ground z-fight with pressure plates / rails / carpets
 * https://bugs.mojang.com/browse/MC-157482 - Lead knot texture z-fighting with bottom connecting board of a fence
 * https://bugs.mojang.com/browse/MC-233983 - Maps in item frames and glow item frames display Z-fighting when viewed from a distance
 * https://bugs.mojang.com/browse/MC-224648 - Pressed buttons placed on painting can cause z-fighting
 * https://bugs.mojang.com/browse/MC-260884 - Protruding cubes on humanoid entity models
 * https://bugs.mojang.com/browse/MC-161583 - Putting an item frame with an anvil on the item frame on the same block as where a torch is causes Z-Fighting
+* https://bugs.mojang.com/browse/MC-97902 - Severe z-fighting inside snow golem
 * https://bugs.mojang.com/browse/MC-225398 - Shulker in minecart or some minecart variation will be outside the minecart when looking from the right angle
 * https://bugs.mojang.com/browse/MC-192680 - Spider Z-fighting between parts of body, and legs
 * https://bugs.mojang.com/browse/MC-226087 - Summoning two shulker next to each other will cause z-fighting
+* https://bugs.mojang.com/browse/MC-131708 - Tall seagrass textures z-fighting
 * https://bugs.mojang.com/browse/MC-239158 - Textures slightly offset under wall blocks
 * https://bugs.mojang.com/browse/MC-248206 - Z-fighting between blocks inside invisible item frames and buttons
 * https://bugs.mojang.com/browse/MC-236052 - Z-fighting can be seen around the necks of small armor stands
