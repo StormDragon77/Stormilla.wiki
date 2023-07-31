@@ -8,11 +8,13 @@ Some fixes include ones Mojang have decided they will not fix/add
 * https://bugs.mojang.com/browse/MC-181777 - Extinguished soul campfires look identical to extinguished normal campfires
 * https://bugs.mojang.com/browse/MC-262651 - Faces of certain "polished" stair block sides appear incorrectly cut off
 * https://bugs.mojang.com/browse/MC-241898 - filled_map_markings overlay texture is improperly centered
+* https://bugs.mojang.com/browse/MC-205287 - Hand texture on steve, alex & zombie villager are inconsistent with zombie & husk hands
 * https://bugs.mojang.com/browse/MC-223528 - Helmet textures are inconsistent
 * https://bugs.mojang.com/browse/MC-213797 - Large dripleaf stem goes through itself
 * https://bugs.mojang.com/browse/MC-259696 - New Iron Door textures have a knob drawn on them, despite being unintuitive
 * https://bugs.mojang.com/browse/MC-178118 - Smooth stone slab side texture is shiny, but top texture/smooth stone block is not
 * https://bugs.mojang.com/browse/MC-144327 - The bottom face texture of a blaze's rods is the same as their top face texture
+* https://bugs.mojang.com/browse/MC-260894 - The colour of map_background is different to other map textures
 * https://bugs.mojang.com/browse/MC-137583 - The sides of quartz, cut sandstone and red sandstone, and polished granite, diorite and andesite slabs appear cut off / double versions of these slabs look like normal blocks
 * https://bugs.mojang.com/browse/MC-178125 - Top texture of gilded blackstone is the same as the side textures
 * https://bugs.mojang.com/browse/MC-214692 - Tripwire when connected to tripwire hooks is not rendered translucent
@@ -32,6 +34,7 @@ Some fixes include ones Mojang have decided they will not fix/add
 * https://bugs.mojang.com/browse/MC-234318 - Small dripleaf stems intersect its leaves
 * https://bugs.mojang.com/browse/MC-137957 - Sandstone and red sandstone walls have side texture on the top and bottom faces
 * https://bugs.mojang.com/browse/MC-129826 - ["shade": false] is missing from potted cross models, resulting in most potted plants appearing darker than they should
+* https://bugs.mojang.com/browse/MC-90566 - The plants of sunflowers don't connect to their stems
 * https://bugs.mojang.com/browse/MC-262700 - Top and bottom faces of lightning rods are not culled by adjacent blocks
 * https://bugs.mojang.com/browse/MC-199238 - Unneeded faces and missing cullface in dragon egg model
 * https://bugs.mojang.com/browse/MC-194120 - Wither's rib cage is not in the center of its model
@@ -97,13 +100,16 @@ Some fixes include ones Mojang have decided they will not fix/add
 * https://bugs.mojang.com/browse/MC-23035 - Nether brick and normal brick textures are not aligned
 * https://bugs.mojang.com/browse/MC-202839 - Netherite armor coloring inconsistency
 * https://bugs.mojang.com/browse/MC-257689 - Porkchops and cooked porkchops have inconsistent textures
+* https://bugs.mojang.com/browse/MC-178067 - Rabbit stew texture is too low
 * https://bugs.mojang.com/browse/MC-250989 - The back faces of locks on Christmas double chests have no texture
 * https://bugs.mojang.com/browse/MC-198727 - The enchantment table book texture has missing pixels
 * https://bugs.mojang.com/browse/MC-260657 - There is a missing pixel on all variants of the crossbow texture
 * https://bugs.mojang.com/browse/MC-238242 - There is an unnecessary black pixel in the upper right corner of small potion UI icons in the inventory
 * https://bugs.mojang.com/browse/MC-178117 - Tiny inconsistency with quartz block/bricks textures
+* https://bugs.mojang.com/browse/MC-260888 - Two black pixels in the Knowledge Book in the recipe button
 * https://bugs.mojang.com/browse/MC-260538 - Two pixels in crafting table side textures have mismatching colors
 * https://bugs.mojang.com/browse/MC-264345 - Vindicator's sleeves are inconsistent
+* https://bugs.mojang.com/browse/MC-182084 - Warped fungus on a stick is pushed one pixel back than a carrot on a stick or fishing rod
 
 # UV Issues
 * https://bugs.mojang.com/browse/MC-183421 - Bell texture is not 16x16
