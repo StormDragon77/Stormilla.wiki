@@ -32,15 +32,13 @@ General Note: palettes of specific materials have been made more consistent
 * Wart blocks now look like they are made of clumped together warts like the crop
 * Wheat palette tweaked, more yellow
 
-# Functional Blocks (This will get split into Functional Blocks and Redstone)
+# Functional Blocks
 * Barrel when open is 3D
 * Beacon's core looks more like the nether star
 * Bell stands fixed stretched textures, given unique textures, bell bottom is more square
 * Bookshelves given chiseled bookshelf colored books and numerous variants with random items in them like globes, hourglasses and plush
 * Brewing stand has better rod texture and has other tweaks
-* Buttons have unique textures instead of pasting the block texture onto them
 * Cake with candle doesn't have big berry on it
-* Calibrated sculk sensor's crystal reshaded
 * Cartography table given better bottom texture
 * Cauldron's feet are simplified, inside given new texture
 * Chipped anvil is slightly less chipped
@@ -48,8 +46,6 @@ General Note: palettes of specific materials have been made more consistent
 * Comparator has new texture
 * Composter given dirty acacia palette, better inside texture**
 * Crafting table has a better bottom texture and sides swapped places so same texture isn't next to itself
-* Daylight sensor is dark oak colored, day and night mode have consistent shading
-* Dispensers and droppers have better bottom textures, dropper's mouth uses vertical version for horizontal
 * Doors have better side textures, lighting fix on right doors and ambient occlusion
 * Enchanting table's cloth tweaked
 * End portal frames are purple, eye of ender texture is rounder
@@ -59,30 +55,37 @@ General Note: palettes of specific materials have been made more consistent
 * Furnace has lit animation, it + smoker and blast furnace have better bottom textures
 * Grindstone's stand has custom texture
 * Iron bars are 3D, have a symmetrical design and are shiner
-* Jukebox changed to a vinyl player with animated playing texture, playing texture has variations
-* Lectern has better bottom texture
-* Lever has unique base texture with a slot for stick, stick is jungle log colored
 * Lit candles have some of their textures tweaked
 * Lightning rod hit by lightning has a texture rather than pure white
 * Loom is darker and has better bottom texture
-* Noteblock is spruce colored
-* Piston model changed to bedrock's, sticky has unique side
 * Potted plants Lighting fixed**, pixel consistent
 * Potted fungi have variations
-* Powered rail is fully gold
-* Pressure plates have unique textures instead of pasting the block texture onto them
-* Rails are 3D and are all shinier
-* Redstone dust no longer has a missing pixel in it's connection
-* Repeater has new texture, locked texture uses custom texture
 * Sea lanterns posterized
 * Shulker box has a darker bottom to match variants, new textures for all colors
 * Smithing table is mangrove and anvil colored and has better side shading
 * Soul campfire has soul soil ashes
 * Soul lantern has sides more like regular
 * Stonecutter wood parts use spruce log colors
-* String is pixel consistent
 * Torches look likes sconces now, applies to other torches
 * Trapdoors have better side textures and lighting fix in different orientations
+
+# Redstone
+* Buttons have unique textures instead of pasting the block texture onto them
+* Calibrated sculk sensor's crystal reshaded
+* Daylight sensor is dark oak colored, day and night mode have consistent shading
+* Dispensers and droppers have better bottom textures, dropper's mouth uses vertical version for horizontal
+* Jukebox changed to a vinyl player with animated playing texture, playing texture has variations
+* Lectern has better bottom texture
+* Lever has unique base texture with a slot for stick, stick is jungle log colored
+* Noteblock is spruce colored
+* Piston model changed to bedrock's, sticky has unique side
+* Powered rail is fully gold
+* Pressure plates have unique textures instead of pasting the block texture onto them
+* Rails are 3D and are all shinier
+* Redstone dust no longer has a missing pixel in it's connection
+* Redstone ore has an off texture
+* Repeater has new texture, locked texture uses custom texture
+* String is pixel consistent
 * Tripwire hook is pixel consistent
 * TNT recolored and label replaced with 2 black straps
 
@@ -128,7 +131,6 @@ General Note: palettes of specific materials have been made more consistent
 * Polished, sandstone and large brick walls have better textures**
 * Polished stairs and sandstone stairs have better textures
 * Prismarine bricks change color like prismarine and tile better
-* Redstone ore has an off texture
 * Smooth stone side given highlight
 * Sandstone stairs have top texture on bottom when upside down
 
