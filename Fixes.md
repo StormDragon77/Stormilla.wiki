@@ -88,10 +88,12 @@ Some fixes include ones Mojang have decided they will not fix/add
 * https://bugs.mojang.com/browse/MC-28561 - Z-Fighting when a sign is placed on top of another sign
 
 # Tiny Texture Issues
+* https://bugs.mojang.com/browse/MC-264125 - All Hanging Signs item texture have incorrect chain color palette
 * https://bugs.mojang.com/browse/MC-245079 - Axes in bad omen icon have different color than iron axe item
 * https://bugs.mojang.com/browse/MC-222208 - Barrel Texture is off a pixel
 * https://bugs.mojang.com/browse/MC-261648 - Black (Tuxedo) Cat's texture has absolutely no shading
 * https://bugs.mojang.com/browse/MC-229831 - Enchanting Table's GUI has three pixels in the top-right corner that shouldn't be there
+* https://bugs.mojang.com/browse/MC-264613 - Furnace, TNT and command block minecart items have miscolored border
 * https://bugs.mojang.com/browse/MC-203405 - Hardcore absorption hearts are not visually different enough from normal absorption hearts
 * https://bugs.mojang.com/browse/MC-174561 - Hoe textures are still inconsistent
 * https://bugs.mojang.com/browse/MC-234118 - Lily pad texture coloring in inventory does not match its block
@@ -100,6 +102,7 @@ Some fixes include ones Mojang have decided they will not fix/add
 * https://bugs.mojang.com/browse/MC-23035 - Nether brick and normal brick textures are not aligned
 * https://bugs.mojang.com/browse/MC-202839 - Netherite armor coloring inconsistency
 * https://bugs.mojang.com/browse/MC-257689 - Porkchops and cooked porkchops have inconsistent textures
+* https://bugs.mojang.com/browse/MC-262456 - Potted cactus top texture appears "flat"
 * https://bugs.mojang.com/browse/MC-178067 - Rabbit stew texture is too low
 * https://bugs.mojang.com/browse/MC-250989 - The back faces of locks on Christmas double chests have no texture
 * https://bugs.mojang.com/browse/MC-198727 - The enchantment table book texture has missing pixels
@@ -125,3 +128,6 @@ Some fixes include ones Mojang have decided they will not fix/add
 * https://bugs.mojang.com/browse/MC-122701 - Sunflowers are stretched
 * https://bugs.mojang.com/browse/MC-262174 - The section of tripwire that is attached to a tripwire hook is stretched
 * https://bugs.mojang.com/browse/MC-214694 - Tripwire which is part of a tripwire hook is not mirrored correctly from behind
+
+# Misc
+* https://bugs.mojang.com/browse/MC-195467 - Missing death message "death.fell.accident.water" and its localization
