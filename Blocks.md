@@ -19,7 +19,7 @@ General Note: palettes of specific materials have been made more consistent
 * Pitcher plant palette changed
 * Propagules retextured to look more like real propagules
 * Pumpkin stems are now a large stem with leaves that connect to the top of the pumpkin**, randomly rotated
-* Pumpkin's little stem is brown, better bottom texture
+* Pumpkin side reshaded to look rounder**, top and bottom use palette of side**, top stem is brown, bottom has unique texture
 * Saplings recolored to better match their adult colors
 * Seagrass made shorter to not poke out of the water
 * Small dripleaf top stem improved, sizes of pixels has been made consistent
