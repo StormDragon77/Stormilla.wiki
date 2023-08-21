@@ -111,7 +111,7 @@ General Note: palettes of specific materials have been made more consistent
 * Beds changed to flat 2D sprites
 * Bell item no longer has the stick
 * Brewing stand looks more accurate to block
-* Buttons given item textures
+* Buttons given item textures that are 3D looking**
 * Cauldron changed to 3D item
 * Campfires and soul campfires are animated and emissive
 * Cartography table rotated so globe faces towards you
@@ -134,7 +134,7 @@ General Note: palettes of specific materials have been made more consistent
 * Light block reshaded, icons have minor tweak to text
 * Lightning rod given 2D sprite
 * Painting changed to a square shape, paintings with a predetermined variant show that variant as it's sprite*
-* Pressure plate in the inventory are centered
+* Pressure plates given 2D sprite**
 * Repeater and comparator are more accurate to their blocks
 * Signs made more consistent, palettes changed, crimson and warped sign's posts are animated and emissive
 * Slabs in the inventory are centered
