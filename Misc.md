@@ -35,7 +35,7 @@
 * Sun made circular and smaller to match moon size, glow made smoother to match sky gradients
 
 # Overlays
-* Entity shadow is now lower resolution
+* Entity shadow is now lower resolution for pixel consistency (for around player sized entities)
 * Nausea screen overlay made smoother
 * Pumpkin blur is now dark orange, mirrored to match what you would actually see looking out
 * Spyglass scope uses new palette
