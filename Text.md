@@ -5,7 +5,7 @@ Things that have been renamed in game.
 * Daylight Detector -> Daylight Sensor
 * Nether Sprouts -> Warped Sprouts
 * Nether Wart -> Crimson Wart
-* Wood Blocks (6 sided logs) -> Full Logs**
+* Wood Blocks (6 sided logs) -> Full Logs
 
 # Entities
 * Minecart/Boat with Chest -> Chest Minecart/Boat (Applies to other minecarts)
@@ -62,3 +62,6 @@ Things that have been renamed in game.
 # Misc
 * Advancement: The Parrots and the Bats -> The Parrots and the Bees
 * (US only) Cancelled -> Canceled
+
+#Splashes
+* Coming Soon
