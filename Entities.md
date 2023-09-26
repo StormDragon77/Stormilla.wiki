@@ -2,10 +2,10 @@
 * Bat is pixel consistent, model fixes minor pixel consistency issues*
 * Cat's eyes are all consistent now, tuxedo cat has actual shading in black areas of fur
 * Chicken given tail, smaller beak and comb (the red thing on head)*, baby chickens are chicks\*, vanilla texture tweaked
-* Cow spots no longer abruptly end at edge of faces, remodeled with snout, animated tail, ears and larger horns while having 6 variants that appear in all biomes* **, babies no longer have horns\*
+* Cow spots no longer abruptly end at edge of faces, remodeled with snout, animated tail, ears and larger horns while having 6 variants that appear in all biomes* , babies no longer have horns\*
 * Donkey's, mule's, llama's chests changed to bag
 * Horse's black dots pattern changed to not be on legs
-* Mooshroom spots changed to pink, has cow remodel as well* **
+* Mooshroom spots changed to pink, has cow remodel as well*
 * Parrots have new textures
 * Pigs have piglin ears that are animated*
 * Saddles of all rideable mobs changed to brown
@@ -13,7 +13,7 @@
 * Snow golem's arms and pumpkin head are pixel consistent, model fixes minor pixel consistency issue on arms*
 * Squids now have a more glow squid-like texture
 * Strider's legs are purple when cold
-* Villager babies have large heads to match zombie forms and other baby mobs* **
+* Villager babies have large heads to match zombie forms and other baby mobs*
 * Wandering trader fixed having 2 hoods, shading is less contrasty
 
 # Neutral
@@ -48,7 +48,7 @@
 * Zombie villager occupations: leatherworker, weaponsmith, mason, armorer now have gloves
 
 # Block Entities
-* Armor stand given unique texture instead of just pasting oak planks onto it**
+* Armor stand given unique texture instead of just pasting oak planks onto it
 * Banner base is dark oak colored
 * Beds have unique bottoms and 3D pillows*
 * Boats are more square*
