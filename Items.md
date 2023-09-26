@@ -1,7 +1,7 @@
 General Note: palettes of specific materials have been made more consistent
 
 # Equipment
-* Arrow given flint tip and border**, held by the middle part in 3rd person
+* Arrow given flint tip and border, held by the middle part in 3rd person
 * Banner pattern items give unique textures
 * Bow's string made more like crossbows, when pulled back the arrow now has a feather
 * Broken elytra made more consistent to regular elytra
@@ -15,7 +15,7 @@ General Note: palettes of specific materials have been made more consistent
 * Ender pearl made purple
 * Experience bottle palette changed and bottle looks like regular splash bottle
 * Eye of ender made purple with a bluish center
-* Firework given new texture which is diagonal and has a border**
+* Firework given new texture which is diagonal and has a border
 * Fishing rod's bobber made more accurate to entity
 * Helmets made more square and given nose guards on textures that have one
 * Invisible armor gains a mirror icon in the top left*
@@ -68,7 +68,7 @@ General Note: palettes of specific materials have been made more consistent
 * Dyes with the circular texture given unique textures, dyes with outdated colors are updated
 * Egg made more orangey
 * Fire charge palette changed
-* Firework star given new texture**
+* Firework star given new texture
 * Glistering melon reshaded with new palette and mirrored
 * Glow ink sac posterized
 * Glowstone given unique texture
@@ -81,7 +81,7 @@ General Note: palettes of specific materials have been made more consistent
 * Phantom membrane no longer has the oversaturated border
 * Prismarine shard now changes color like the block does
 * Redstone dust given unique texture that looks similar to block
-* Scute reshaded**
+* Scute reshaded
 * Sea pickle given border
 * Stick given oak log palette and made more natural looking
 * Sugar given unique texture like sugar cubes
@@ -111,7 +111,7 @@ General Note: palettes of specific materials have been made more consistent
 * Beds changed to flat 2D sprites
 * Bell item no longer has the stick
 * Brewing stand looks more accurate to block
-* Buttons given item textures that are 3D looking**
+* Buttons given item textures that are 3D looking
 * Cauldron changed to 3D item
 * Campfires and soul campfires are animated and emissive
 * Cartography table rotated so globe faces towards you
@@ -134,7 +134,7 @@ General Note: palettes of specific materials have been made more consistent
 * Light block reshaded, icons have minor tweak to text
 * Lightning rod given 2D sprite
 * Painting changed to a square shape, paintings with a predetermined variant show that variant as it's sprite*
-* Pressure plates given 2D sprite**
+* Pressure plates given 2D sprite
 * Repeater and comparator are more accurate to their blocks
 * Signs made more consistent, palettes changed, crimson and warped sign's posts are animated and emissive
 * Slabs in the inventory are centered
