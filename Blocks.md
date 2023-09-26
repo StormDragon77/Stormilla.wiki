@@ -1,7 +1,7 @@
 General Note: palettes of specific materials have been made more consistent
 
 # Foliage
-* Bamboo stalks shaded more like bamboo planks**
+* Bamboo stalks shaded more like bamboo planks
 * Big dripleaf, when tilted, doesn't have the stem poking through the leaf
 * Cactus prickles point out of the block now
 * Fast leaves have dark green gaps instead of black
@@ -11,15 +11,15 @@ General Note: palettes of specific materials have been made more consistent
 * Jack o' Lantern given emissive*, carved pumpkin and jack o' lantern have carved top
 * Kelp block's strap connects on all sides
 * Lily pad given new texture with variants that have a pink or white lotus
-* Melon stems are now large stems that connect to the top of the melon**, randomly rotated
+* Melon stems are now large stems that connect to the top of the melon, randomly rotated
 * Melons are greener, better bottom texture
 * Moss is randomly rotated, texture tweaked to tile better
 * Netherwart has different colored growth stages
 * Nylium is recolored to not have the netherrack or green splotches, given random rotation
 * Pitcher plant palette changed
 * Propagules retextured to look more like real propagules
-* Pumpkin stems are now a large stem with leaves that connect to the top of the pumpkin**, randomly rotated
-* Pumpkin side reshaded to look rounder**, top and bottom use palette of side**, top stem is brown, bottom has unique texture
+* Pumpkin stems are now a large stem with leaves that connect to the top of the pumpkin, randomly rotated
+* Pumpkin side reshaded to look rounder, top and bottom use palette of side, top stem is brown, bottom has unique texture
 * Saplings recolored to better match their adult colors
 * Seagrass made shorter to not poke out of the water
 * Small dripleaf top stem improved, sizes of pixels has been made consistent
@@ -44,7 +44,7 @@ General Note: palettes of specific materials have been made more consistent
 * Chipped anvil is slightly less chipped
 * Chiseled bookshelves given numerous variants
 * Comparator has new texture
-* Composter given dirty acacia palette, better inside texture**
+* Composter given dirty acacia palette
 * Crafting table has a better bottom texture and sides swapped places so same texture isn't next to itself
 * Doors have better side textures, lighting fix on right doors and ambient occlusion
 * Enchanting table's cloth tweaked
@@ -58,7 +58,7 @@ General Note: palettes of specific materials have been made more consistent
 * Lit candles have some of their textures tweaked
 * Lightning rod hit by lightning has a texture rather than pure white
 * Loom is darker and has better bottom texture
-* Potted plants Lighting fixed**, pixel consistent
+* Potted plants Lighting fixed, pixel consistent
 * Potted fungi have variations
 * Sea lanterns posterized
 * Shulker box has a darker bottom to match variants, new textures for all colors
@@ -108,13 +108,13 @@ General Note: palettes of specific materials have been made more consistent
 * Oak doors and trapdoors have new palette and are 3D
 * Oak uses a less green palette
 * Planks contrast made more consistent
-* Stripped logs have tweaked palettes mainly to remove green tints, some are given unique textures**
+* Stripped logs have tweaked palettes mainly to remove green tints, some are given unique textures
 * Warped logs are blue
 * Warped planks are smoother
 * Warped trapdoor is 3D
 
 # Stones
-* Bedrock given a new texture looking like a natural, rough and thick rock**
+* Bedrock given a new texture looking like a natural, rough and thick rock
 * Blackstone palette tweaked
 * Colored terracotta given updated textures like regular terracotta
 * Copper ore has variants, 2 rare variants spawn fully unoxidized and fully oxidized
@@ -128,7 +128,7 @@ General Note: palettes of specific materials have been made more consistent
 * Lapis ore given new texture based on original one
 * Mud bricks fixed mirroring issue
 * Polished, quartz and sandstone double slabs and bottom slabs have textures like smooth stone double slab
-* Polished, sandstone and large brick walls have better textures**
+* Polished, sandstone and large brick walls have better textures
 * Polished stairs and sandstone stairs have better textures
 * Prismarine bricks change color like prismarine and tile better
 * Smooth stone side given highlight
