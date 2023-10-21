@@ -10,6 +10,7 @@ Some fixes include ones Mojang have decided they will not fix/add
 * https://bugs.mojang.com/browse/MC-241898 - filled_map_markings overlay texture is improperly centered
 * https://bugs.mojang.com/browse/MC-205287 - Hand texture on steve, alex & zombie villager are inconsistent with zombie & husk hands
 * https://bugs.mojang.com/browse/MC-223528 - Helmet textures are inconsistent
+* https://bugs.mojang.com/browse/MC-161416 - Inconsistent zombie villager textures\**
 * https://bugs.mojang.com/browse/MC-213797 - Large dripleaf stem goes through itself
 * https://bugs.mojang.com/browse/MC-259696 - New Iron Door textures have a knob drawn on them, despite being unintuitive
 * https://bugs.mojang.com/browse/MC-178118 - Smooth stone slab side texture is shiny, but top texture/smooth stone block is not
@@ -104,6 +105,7 @@ Some fixes include ones Mojang have decided they will not fix/add
 * https://bugs.mojang.com/browse/MC-257689 - Porkchops and cooked porkchops have inconsistent textures
 * https://bugs.mojang.com/browse/MC-262456 - Potted cactus top texture appears "flat"
 * https://bugs.mojang.com/browse/MC-178067 - Rabbit stew texture is too low
+* https://bugs.mojang.com/browse/MC-243777 - Some legs of cats use wrong bottom texture colors for feet\**
 * https://bugs.mojang.com/browse/MC-250989 - The back faces of locks on Christmas double chests have no texture
 * https://bugs.mojang.com/browse/MC-198727 - The enchantment table book texture has missing pixels
 * https://bugs.mojang.com/browse/MC-260657 - There is a missing pixel on all variants of the crossbow texture
