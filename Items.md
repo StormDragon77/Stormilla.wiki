@@ -89,20 +89,18 @@ General Note: palettes of specific materials have been made more consistent
 # Foliage
 * Azalea bushes are centered in the inventory
 * Bamboo reshaded and given a border
-* Beetroot seeds changed
 * Big dripleaf given a 2D sprite
 * Chorus plant item looks like how it actually is as a block
+* Double tall plants given better custom items\**
 * Hanging roots fixed z-fighting issue
 * Jungle leaves now have the fruit parts remain yellow
 * Kelp border tweaked
 * Lily pad changed
-* Melon seeds tweaked
-* Pumpkin seeds tweaked
+* Seeds (including cocoa beans) given new textures being larger and given borders\**
 * Small dripleaf given 2D sprite
 * Spore blossom given front facing 2D sprite
 * Sugar cane tweaked
 * Sweet berries given particle that lacks leaves and stick
-* Torchflower seeds tweaked
 * Wheat seeds changed to yellow
 
 # Blocks
