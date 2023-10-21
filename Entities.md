@@ -9,7 +9,7 @@
 * Parrots have new textures
 * Pigs have piglin ears that are animated*
 * Saddles of all rideable mobs changed to brown
-* Sheep have entire wool texture colored so you can tell what color sheared sheep are*
+* Sheep have entire wool texture colored so you can tell what color sheared sheep are* (remodeled with snout, given tail on texture and other smaller changes\**)
 * Snow golem's arms and pumpkin head are pixel consistent, model fixes minor pixel consistency issue on arms*
 * Squids now have a more glow squid-like texture
 * Strider's legs are purple when cold
