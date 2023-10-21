@@ -36,7 +36,7 @@ General Note: palettes of specific materials have been made more consistent
 * Barrel when open is 3D
 * Beacon's core looks more like the nether star
 * Bell stands fixed stretched textures, given unique textures, bell bottom is more square
-* Bookshelves given chiseled bookshelf colored books and numerous variants with random items in them like globes, hourglasses and plush
+* Bookshelves given chiseled bookshelf colored books and numerous variants with random items in them like globes, hourglasses and plush, given custom top and bottom texture\**
 * Brewing stand has better rod texture and has other tweaks
 * Cake with candle doesn't have big berry on it
 * Cartography table given better bottom texture
@@ -74,6 +74,7 @@ General Note: palettes of specific materials have been made more consistent
 * Calibrated sculk sensor's crystal reshaded
 * Daylight sensor is dark oak colored, day and night mode have consistent shading
 * Dispensers and droppers have better bottom textures, dropper's mouth uses vertical version for horizontal
+* Hopper given hole in inside texture, given new bottom texture\**
 * Jukebox changed to a vinyl player with animated playing texture, playing texture has variations
 * Lectern has better bottom texture
 * Lever has unique base texture with a slot for stick, stick is jungle log colored
@@ -86,7 +87,7 @@ General Note: palettes of specific materials have been made more consistent
 * Redstone ore has an off texture
 * Repeater has new texture, locked texture uses custom texture
 * String is pixel consistent
-* Tripwire hook is pixel consistent
+* Tripwire hook is pixel consistent, wood part given custom texture\**
 * TNT recolored and label replaced with 2 black straps
 
 # Wood
@@ -138,7 +139,7 @@ General Note: palettes of specific materials have been made more consistent
 * Bone block top is more square
 * Brain coral, gravel tweaked to tile better
 * Bricks and netherbricks now align
-* Chain connection tweaked
+* Chain connection tweaked, no longer cuts off at edge of grid\**
 * Chiseled sandstone and red sandstone given extra symbols
 * Cobweb is translucent*
 * Cut and chiseled sandstones have new bottom texture
