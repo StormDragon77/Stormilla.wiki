@@ -6,7 +6,6 @@ Custom names on the left and description on the right (SOME name tags are case s
 * Golden Totem - Makes the totem of undying gold
 * Ruby - Changes emeralds into an updated version of rubies
 * Withered Bone or Wither Bone - Changes a bone into a wither skeleton's bone
-* Ice Cream Sandwich - Turns a book into an ice cream sandwich, unfortunately not consumable
 
 ### Entities
 * Pink Wither - Applies an updated pink wither skin from April Fools 2015 to the wither
