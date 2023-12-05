@@ -8,7 +8,7 @@ General Note: palettes of specific materials have been made more consistent
 * Fungus are all 3D and have variants of singular and clustered mushshrooms
 * Glow berries reshaded and tweaked
 * Haybales palette tweaked, more yellow
-* Jack o' Lantern given emissive*, carved pumpkin and jack o' lantern have carved top
+* Jack o' Lantern given emissive*, carved pumpkin and jack o' lantern have carved top and 60+ variants\**
 * Kelp block's strap connects on all sides
 * Lily pad given new texture with variants that have a pink or white lotus
 * Melon stems are now large stems that connect to the top of the melon, randomly rotated
@@ -28,7 +28,7 @@ General Note: palettes of specific materials have been made more consistent
 * Sunflower given new face and random rotation, stem connects to face
 * Sweet berry bush berries are tweaked
 * Torchflower purple leaf tips tweaked
-* Vine model slightly moved position
+* Vine no longer cuts off at the edge of grid\**
 * Wart blocks now look like they are made of clumped together warts like the crop
 * Wheat palette tweaked, more yellow
 
@@ -74,7 +74,7 @@ General Note: palettes of specific materials have been made more consistent
 * Calibrated sculk sensor's crystal reshaded
 * Daylight sensor is dark oak colored, day and night mode have consistent shading
 * Dispensers and droppers have better bottom textures, dropper's mouth uses vertical version for horizontal
-* Hopper given hole in inside texture, given new bottom texture\**
+* Hopper given unique textures for inside and bottom\**, textures on side hopper imporved\**
 * Jukebox changed to a vinyl player with animated playing texture, playing texture has variations
 * Lectern has better bottom texture
 * Lever has unique base texture with a slot for stick, stick is jungle log colored
