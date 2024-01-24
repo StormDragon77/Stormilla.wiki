@@ -29,7 +29,7 @@
 * Wither changed to black skull with light border for better visibility
 
 # Sky/Weather
-* End sky changed to starry sky
+* End sky changed to pure purple
 * Moon made circular, glow made smoother to match sky gradients
 * Rain and snow are clearer
 * Sun made circular and smaller to match moon size, glow made smoother to match sky gradients
