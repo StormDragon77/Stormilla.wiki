@@ -63,5 +63,5 @@ Things that have been renamed in game.
 * Advancement: The Parrots and the Bats -> The Parrots and the Bees
 * (US only) Cancelled -> Canceled
 
-#Splashes
+# Splashes
 * Coming Soon
