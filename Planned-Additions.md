@@ -3,14 +3,13 @@
 * Center items in inventory
 * CIT armor like minimal, crowns
 * Baby dolphins and squid
-* Unique texture for walls and pressure plates
 * Better boss bars
 * Center items in inventory
 * Unique debug stick texture
 * Update old mobs models and textures like farm animals and dragon
 * Fix all z-fighting issues
 * More biome water colors
-* Animate light sources
+* Animate light sources similar to lanterns
 * CIT elytras like dragon, phantom and bat wings
 * Add more depth to textures that are "flat"
 * Update older textures such as illagers, endermen, dragon, silverfish
@@ -24,4 +23,4 @@
 * Camo creepers
 * Give all redstone components a powered texture
 * Piglin brutes looking more different from piglins
-* Improve items: buckets, bowls, string, horse armor, bottles, buttons, chain, feather, banner pattern, foods, lanterns
+* Improve items: buckets, bowls, string, horse armor, bottles, chain, feather, banner pattern, foods, lanterns
