@@ -9,7 +9,7 @@
 * Parrots have new textures
 * Pigs have piglin ears that are animated*
 * Saddles of all rideable mobs changed to brown
-* Sheep have entire wool texture colored so you can tell what color sheared sheep are* (remodeled with snout, given tail on texture and other smaller changes\**)
+* Sheep have entire wool texture colored so you can tell what color sheared sheep are* (remodeled with snout, given tail on texture and other smaller changes)
 * Snow golem's arms and pumpkin head are pixel consistent, model fixes minor pixel consistency issue on arms*
 * Squids now have a more glow squid-like texture
 * Strider's legs are purple when cold
@@ -20,7 +20,7 @@
 * Iron golem is now white with poppies growing on it's vines
 * Piglins that are babies don't have tusks*, eyes are emissive*
 * Pufferfish at medium and large sizes now have the tail the small one has
-* Wolf given new texture with gray back and white underside. Tails wag back and forth* <details><summary>Has 3 other variants*</summary>Wolves can spawn in forests, taigas, snowy taigas, groves, old growth taigas<br />Gray spawns most in taigas and forests, does not spawn in snowy taigas<br />Brown spawns most in old growth taigas, does not spawn in groves or snowy taigas<br />White spawns most in groves and snowy taigas, does not spawn in forests or old growth taigas<br />Black is very rare, does not spawn in groves or snowy taigas</details>
+* Wolf given new texture with gray back and white underside. Tails wag back and forth and snout is wider* <details><summary>Has 3 other variants*</summary>Wolves can spawn in forests, taigas, snowy taigas, groves, old growth taigas<br />Gray spawns most in taigas and forests, does not spawn in snowy taigas<br />Brown spawns most in old growth taigas, does not spawn in groves or snowy taigas<br />White spawns most in groves and snowy taigas, does not spawn in forests or old growth taigas<br />Black is very rare, does not spawn in groves or snowy taigas</details>
 * Zombified piglin's skin color changed to piglin's and wear torn piglin clothes, sometimes spawns with torn brute's clothes*
 
 # Hostile
