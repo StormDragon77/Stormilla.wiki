@@ -8,7 +8,7 @@ General Note: palettes of specific materials have been made more consistent
 * Fungus are all 3D and have variants of singular and clustered mushshrooms
 * Glow berries reshaded and tweaked
 * Haybales palette tweaked, more yellow
-* Jack o' Lantern given emissive*, carved pumpkin and jack o' lantern have carved top and 60+ variants\**
+* Jack o' Lantern given emissive*, carved pumpkin and jack o' lantern have carved top and 60+ variants
 * Kelp block's strap connects on all sides
 * Lily pad given new texture with variants that have a pink or white lotus
 * Melon stems are now large stems that connect to the top of the melon, randomly rotated
@@ -28,7 +28,7 @@ General Note: palettes of specific materials have been made more consistent
 * Sunflower given new face and random rotation, stem connects to face
 * Sweet berry bush berries are tweaked
 * Torchflower purple leaf tips tweaked
-* Vine no longer cuts off at the edge of grid\**
+* Vine no longer cuts off at the edge of grid
 * Wart blocks now look like they are made of clumped together warts like the crop
 * Wheat palette tweaked, more yellow
 
@@ -36,8 +36,9 @@ General Note: palettes of specific materials have been made more consistent
 * Barrel when open is 3D
 * Beacon's core looks more like the nether star
 * Bell stands fixed stretched textures, given unique textures, bell bottom is more square
-* Bookshelves given chiseled bookshelf colored books and numerous variants with random items in them like globes, hourglasses and plush, given custom top and bottom texture\**
+* Bookshelves given chiseled bookshelf colored books and numerous variants with random items in them like globes, hourglasses and plush, given custom top and bottom texture
 * Brewing stand has better rod texture and has other tweaks
+* Candles have some of their textures tweaked
 * Cake with candle doesn't have big berry on it
 * Cartography table given better bottom texture
 * Cauldron's feet are simplified, inside given new texture
@@ -55,7 +56,6 @@ General Note: palettes of specific materials have been made more consistent
 * Furnace has lit animation, it + smoker and blast furnace have better bottom textures
 * Grindstone's stand has custom texture
 * Iron bars are 3D, have a symmetrical design and are shiner
-* Lit candles have some of their textures tweaked
 * Lightning rod hit by lightning has a texture rather than pure white
 * Loom is darker and has better bottom texture
 * Potted plants Lighting fixed, pixel consistent
@@ -74,7 +74,7 @@ General Note: palettes of specific materials have been made more consistent
 * Calibrated sculk sensor's crystal reshaded
 * Daylight sensor is dark oak colored, day and night mode have consistent shading
 * Dispensers and droppers have better bottom textures, dropper's mouth uses vertical version for horizontal
-* Hopper given unique textures for inside and bottom\**, textures on side hopper imporved\**
+* Hopper given unique textures for inside and bottom, textures on side hopper imporved
 * Jukebox changed to a vinyl player with animated playing texture, playing texture has variations
 * Lectern has better bottom texture
 * Lever has unique base texture with a slot for stick, stick is jungle log colored
@@ -87,13 +87,13 @@ General Note: palettes of specific materials have been made more consistent
 * Redstone ore has an off texture
 * Repeater has new texture, locked texture uses custom texture
 * String is pixel consistent
-* Tripwire hook is pixel consistent, wood part given custom texture\**
+* Tripwire hook is pixel consistent, wood part given custom texture
 * TNT recolored and label replaced with 2 black straps
 
 # Wood
 * Acacia doors and trapdoors have a new texture with more orange palette and are 3D
 * Bamboo doors and trapdoors are 3D
-* Bamboo palette is less green
+* Bamboo palette is less green, blocks are all reshaded
 * Birch doors and trapdoors are reshaded and are 3D
 * Cherry doors and trapdoors are 3D
 * Crimson trapdoor is 3D
@@ -133,13 +133,12 @@ General Note: palettes of specific materials have been made more consistent
 * Polished stairs and sandstone stairs have better textures
 * Prismarine bricks change color like prismarine and tile better
 * Smooth stone side given highlight
-* Sandstone stairs have top texture on bottom when upside down
 
 # Misc
 * Bone block top is more square
 * Brain coral, gravel tweaked to tile better
 * Bricks and netherbricks now align
-* Chain connection tweaked, no longer cuts off at edge of grid\**
+* Chain connection tweaked, no longer cuts off at edge of grid
 * Chiseled sandstone and red sandstone given extra symbols
 * Cobweb is translucent*
 * Cut and chiseled sandstones have new bottom texture
