@@ -70,7 +70,7 @@
 * Dragon fireball matches bedrock and is pixel consistent
 * Elytra side fixed stretching
 * Enchanting table book looks more like book item, enchanting book is purple and lectern is red*
-* End crystal is now a purple orb, glass color uses glass palette
+* End crystal is now a purple orb, glass color uses glass palette, bedrock base changed to match block changes
 * Experience orbs are pixel consistent
 * Fishing bobber is iron colored
 * Guardian beam is pixel consistent
