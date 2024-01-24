@@ -27,10 +27,11 @@ General Note: palettes of specific materials have been made more consistent
 * Name tags change texture for easter egg names*
 * Netherite armor looks more like it does on the player
 * Saddles made brown
-* Shears tweaked
+* Shears tweaked, held better in third person
 * Shield is centered in item frames and on the ground, faces forward in inventory
 * Spectral arrow's palette changed, given border and emissive
 * Spyglass given copper and amethyst colors, fixed z-fighting issue
+* Swords, pickaxes and shovels have the lit side facing upwards now in third person
 * Tipped arrows have animated effect particles in texture, given border and emissive
 * Totem of undying tweaked
 * Trident item has new palette
@@ -91,30 +92,33 @@ General Note: palettes of specific materials have been made more consistent
 * Bamboo reshaded and given a border
 * Big dripleaf given a 2D sprite
 * Chorus plant item looks like how it actually is as a block
-* Double tall plants given better custom items\**
+* Double tall plants given better custom items
 * Hanging roots fixed z-fighting issue
 * Jungle leaves now have the fruit parts remain yellow
 * Kelp border tweaked
 * Lily pad changed
-* Seeds (including cocoa beans) given new textures being larger and given borders\**
+* Seeds (including cocoa beans) given new textures being larger and given borders
 * Small dripleaf given 2D sprite
 * Spore blossom given front facing 2D sprite
 * Sugar cane tweaked
 * Sweet berries given particle that lacks leaves and stick
+* Vines are held from the top in third person
 * Wheat seeds changed to yellow
 
 # Blocks
 * Banner faces forward in inventory
 * Barrier reshaded with new palette
-* Beds changed to flat 2D sprites
+* Beds changed to 2D sprites
 * Bell item no longer has the stick
 * Brewing stand looks more accurate to block
 * Buttons given item textures that are 3D looking
-* Cauldron changed to 3D item
 * Campfires and soul campfires are animated and emissive
+* Carpets have a 2D sprite being partially rolled up
 * Cartography table rotated so globe faces towards you
+* Cauldron changed to 3D item
 * Chains given a better texture that is circular
 * Conduit given 2D texture
+* Cracked dark brick blocks have a purple cracked icon over them
 * Doors given completely new textures
 * Enchanting table given a closed book, book is purple with cit*
 * End portal frame centered in inventory
