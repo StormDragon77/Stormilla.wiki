@@ -14,3 +14,6 @@ Custom names on the left and description on the right (SOME name tags are case s
 
 ### Armor
 * nvs, invisible - Makes armor invisible so you can see your skin
+
+### Elytra
+* Storm Wings - Changes the elytra to Storm's dragon wings
