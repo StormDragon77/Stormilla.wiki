@@ -5,7 +5,7 @@ General Note: palettes of specific materials have been made more consistent
 * Banner pattern items give unique textures
 * Bow's string made more like crossbows, when pulled back the arrow now has a feather
 * Broken elytra made more consistent to regular elytra
-* Buckets centered
+* Buckets retextured, no longer uses outline for rim, lava is redish and powder snow is bluish
 * Bundle is now brown and rope is lead colored
 * Carrot on carrot on a stick changed to look carrot-like
 * Clock given more naturally colored sky and celestial bodies
@@ -18,6 +18,7 @@ General Note: palettes of specific materials have been made more consistent
 * Firework given new texture which is diagonal and has a border
 * Fishing rod's bobber made more accurate to entity
 * Helmets made more square and given nose guards on textures that have one
+* Horse armor retextured to be more horse shaped and have outline
 * Invisible armor gains a mirror icon in the top left*
 * Knowledge book given new texture with bookmark
 * Lava in buckets looks more like the block
@@ -37,6 +38,7 @@ General Note: palettes of specific materials have been made more consistent
 * Trident item has new palette
 * Turtle helmet given straps like the entity texture has
 * Warped fungus on a stick's rod changed to warped bark
+* Wolf armor given border and reshaded
 * Wooden tools given oak palette
 * Writable books given new texture with a vile of ink
 * Written books given new texture
@@ -44,6 +46,7 @@ General Note: palettes of specific materials have been made more consistent
 # Consumables
 * Apple and golden apple tweaked
 * Beetroot given leaves, particle lacks leaves
+* Bowls retextured, no longer uses outline for rim
 * Cake made square shaped
 * Chorus fruit and popped chorus fruit given a consistent palette
 * Cooked porkchop given new texture that is more orangey
@@ -85,6 +88,7 @@ General Note: palettes of specific materials have been made more consistent
 * Scute reshaded
 * Sea pickle given border
 * Stick given oak log palette and made more natural looking
+* String given border and tweaked
 * Sugar given unique texture like sugar cubes
 
 # Foliage
@@ -97,6 +101,7 @@ General Note: palettes of specific materials have been made more consistent
 * Jungle leaves now have the fruit parts remain yellow
 * Kelp border tweaked
 * Lily pad changed
+* Moss carpet item has 2D sprite looking partially rolled up
 * Seeds (including cocoa beans) given new textures being larger and given borders
 * Small dripleaf given 2D sprite
 * Spore blossom given front facing 2D sprite
@@ -107,7 +112,7 @@ General Note: palettes of specific materials have been made more consistent
 
 # Blocks
 * Banner faces forward in inventory
-* Barrier reshaded with new palette
+* Barrier reshaded with new palette and made rounder
 * Beds changed to 2D sprites
 * Bell item no longer has the stick
 * Brewing stand looks more accurate to block
@@ -143,7 +148,7 @@ General Note: palettes of specific materials have been made more consistent
 * Sniffer egg now faces the other direction like all other diagonal items
 * Stained glass panes given new texture to not fill entire slot in inventory
 * Stonecutter given 2D animated sprite
-* Structure void reshaded with new palette
+* Structure void reshaded with new palette and made rounder
 * Torches, soul torches and redstone torches have a diagonal 2D sprite
 * Trapdoors given 2D sprites
 * Tripwire hook looks more accurate to block
