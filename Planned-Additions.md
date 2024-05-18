@@ -23,4 +23,4 @@
 * Camo creepers
 * Give all redstone components a powered texture
 * Piglin brutes looking more different from piglins
-* Improve items: buckets, bowls, string, horse armor, bottles, chain, feather, banner pattern, foods, lanterns
+* Improve items: bottles, chain, feather, banner pattern, foods, lanterns
