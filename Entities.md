@@ -1,6 +1,5 @@
 # Passive
-* Bat is pixel consistent, model fixes minor pixel consistency issues*
-* Cat's eyes are all consistent now, tuxedo cat has actual shading in black areas of fur
+* Cat's eyes are all consistent now, tuxedo cat has actual shading in black areas of fur, collars match wolves'
 * Chicken given tail, smaller beak and comb (the red thing on head)*, baby chickens are chicks\*, vanilla texture tweaked
 * Cow spots no longer abruptly end at edge of faces, remodeled with snout, animated tail, ears and larger horns while having 6 variants that appear in all biomes* , babies no longer have horns\*
 * Donkey's, mule's, llama's chests changed to bag
@@ -8,6 +7,7 @@
 * Mooshroom spots changed to pink, has cow remodel as well*
 * Parrots have new textures
 * Pigs have piglin ears that are animated*
+* Rabbits are now pixel consistent with slight redesign with longer head*, palettes and patterns tweaked
 * Saddles of all rideable mobs changed to brown
 * Sheep have entire wool texture colored so you can tell what color sheared sheep are* (remodeled with snout, given tail on texture and other smaller changes)
 * Snow golem's arms and pumpkin head are pixel consistent, model fixes minor pixel consistency issue on arms*
@@ -17,6 +17,7 @@
 * Wandering trader fixed having 2 hoods, shading is less contrasty
 
 # Neutral
+* Enderman given new texture with more shape to their body and a purple hue, has model that makes legs and arms have different texture*
 * Iron golem is now white with poppies growing on it's vines
 * Piglins that are babies don't have tusks*, eyes are emissive*
 * Pufferfish at medium and large sizes now have the tail the small one has
@@ -25,7 +26,7 @@
 
 # Hostile
 * Blaze given new palette and bottom of rods fixed
-* Cave spiders have green eyes*
+* Cave spiders have green eyes and are pixel consistent*
 * Creepers have a new texture inspired by promotional art, charged texture is posterized
 * Elder guardian is pixel consistent, eyes are emissive*
 * Endermite looks more like a mite or beetle, has pincers and legs*
@@ -53,6 +54,7 @@
 * Beds have unique bottoms and 3D pillows*
 * Boats are more square*
 * Chests give spruce planks appearance, no longer clips into itself*, 3D when opened*, have updated Christmas texture
+* Conduit made pixel consistent*, palette changed
 * Ender chests are purple, 3D when opened*
 * Glow item frames are glow squid colored
 * Item frames are brown, empty parts of map have a map background, frame uses stripped birch instead of birch planks
@@ -63,7 +65,7 @@
 
 # Misc
 * Armor trims palettes tweaked
-* Arrows have their tips tweaked, all variants match item changes
+* Arrows have their tips tweaked, look like their items
 * Beacon beam is pixel consistent
 * Chainmail boots now have a bottom
 * Chainmail helmet had texture inconsistencies that are fixed
