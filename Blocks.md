@@ -7,12 +7,13 @@ General Note: palettes of specific materials have been made more consistent
 * Fast leaves have dark green gaps instead of black
 * Fungus are all 3D and have variants of singular and clustered mushshrooms
 * Glow berries reshaded and tweaked
+* Grass blocks and other foliage have yellowish tinted light colors and blueish tinted dark colors
 * Haybales palette tweaked, more yellow
 * Jack o' Lantern given emissive*, carved pumpkin and jack o' lantern have carved top and 60+ variants
 * Kelp block's strap connects on all sides
 * Lily pad given new texture with variants that have a pink or white lotus
 * Melon stems are now large stems that connect to the top of the melon, randomly rotated
-* Melons are greener, better bottom texture
+* Melons are retextured, has different texture and color variants, better bottom texture
 * Moss is randomly rotated, texture tweaked to tile better
 * Netherwart has different colored growth stages
 * Nylium is recolored to not have the netherrack or green splotches, given random rotation
@@ -49,7 +50,7 @@ General Note: palettes of specific materials have been made more consistent
 * Crafting table has a better bottom texture and sides swapped places so same texture isn't next to itself
 * Doors have better side textures, lighting fix on right doors and ambient occlusion
 * Enchanting table's cloth tweaked
-* End portal frames are purple, eye of ender texture is rounder
+* End portal frames are purple and made of obsidian, side lights up with eye in it, top redesigned, eye of ender texture is rounder
 * Farmland has new textures for different moisture levels, has side textures
 * Fletching table given better bottom texture, bows and arrows updated
 * Flower pots given new texture, empty has no dirt, dirt changes depending on plant
@@ -58,6 +59,7 @@ General Note: palettes of specific materials have been made more consistent
 * Iron bars are 3D, have a symmetrical design and are shiner
 * Lightning rod hit by lightning has a texture rather than pure white
 * Loom is darker and has better bottom texture
+* Nether portal block is brighter
 * Potted plants Lighting fixed, pixel consistent
 * Potted fungi have variations
 * Sea lanterns posterized
