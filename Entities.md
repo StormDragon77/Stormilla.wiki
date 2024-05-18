@@ -21,7 +21,7 @@
 * Iron golem is now white with poppies growing on it's vines
 * Piglins that are babies don't have tusks*, eyes are emissive*
 * Pufferfish at medium and large sizes now have the tail the small one has
-* Wolf given new texture with gray back and white underside. Tails wag back and forth and snout is wider* <details><summary>Has 3 other variants*</summary>Wolves can spawn in forests, taigas, snowy taigas, groves, old growth taigas<br />Gray spawns most in taigas and forests, does not spawn in snowy taigas<br />Brown spawns most in old growth taigas, does not spawn in groves or snowy taigas<br />White spawns most in groves and snowy taigas, does not spawn in forests or old growth taigas<br />Black is very rare, does not spawn in groves or snowy taigas</details>
+* Wolf given new texture with gray back and white underside. Tails wag back and forth and snout is wider*, 4 wolves have an extra variant (ashen, woods, snowy and black)
 * Zombified piglin's skin color changed to piglin's and wear torn piglin clothes, sometimes spawns with torn brute's clothes*
 
 # Hostile
@@ -82,6 +82,7 @@
 * Leather leggings are overalls
 * Minecart given new palette to look shiny, minecarts with blocks in them are pixel consistent*
 * Netherite leggings and all other armor pieces given consistent palette
+* Shield handle is 3D instead of having a black hole*
 * Shield banner patterns have been improved, colored like spruce wood
 * Shulker bullet is more pixel consistent
 * Trident riptide texture now matches bedrock's
