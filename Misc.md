@@ -30,9 +30,9 @@
 
 # Sky/Weather
 * End sky changed to pure purple
-* Moon made circular, glow made smoother to match sky gradients
+* Moon retextured and made larger to match sun size, glow made smoother to match sky gradients
 * Rain and snow are clearer
-* Sun made circular and smaller to match moon size, glow made smoother to match sky gradients
+* Sun made smaller to match moon size, glow made smoother to match sky gradients
 
 # Overlays
 * Entity shadow is now lower resolution for pixel consistency (for around player sized entities)
