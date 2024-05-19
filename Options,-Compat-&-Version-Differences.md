@@ -1,10 +1,10 @@
-# Options
+# Options*
 * Dark Mode
 * 3D Models
 * Redstone Block Emissive
 * Carved Pumpkin Overlay
 
-# Compatibility
+# Compatibility*
 * EMF Fixes (turns off models that don't work)
 * NotEnoughAnimations Lantern Fix (fixes the lantern being held sideways in air)
 * Vines Z-Fighting with Shaders (turns off the feature of vines going into neighboring blocks to not get cut off)
