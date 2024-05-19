@@ -1,3 +1,14 @@
+# Options
+* Dark Mode
+* 3D Models
+* Redstone Block Emissive
+* Carved Pumpkin Overlay
+
+# Compatibility
+* EMF Fixes (turns off models that don't work)
+* NotEnoughAnimations Lantern Fix (fixes the lantern being held sideways in air)
+* Vines Z-Fighting with Shaders (turns off the feature of vines going into neighboring blocks to not get cut off)
+
 # Version Differences
 ### 1.20.2 
 * Old pixel consistent bat
@@ -13,14 +24,3 @@
 * Classic wolf returns
 * Wolf variants are now variants of the new vanilla variants*, all variants gotten in previous versions will revert to pale (classic) wolves
 * Create world tabs, header and footer removed in favor of new translucent ones
-
-# Compatibility
-* EMF Fixes (turns off models that don't work)
-* NotEnoughAnimations Lantern Fix (fixes the lantern being held sideways in air)
-* Vines Z-Fighting with Shaders (turns off the feature of vines going into neighboring blocks to not get cut off)
-
-# Options
-* Dark Mode
-* 3D Models
-* Redstone Block Emissive
-* Carved Pumpkin Overlay
