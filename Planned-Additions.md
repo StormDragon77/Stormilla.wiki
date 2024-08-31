@@ -2,7 +2,6 @@
 * Pixel consistency for certain mobs, babies, blocks, etc.
 * Center items in inventory
 * CIT armor like minimal, crowns
-* Baby dolphins and squid
 * Better boss bars
 * Center items in inventory
 * Unique debug stick texture
