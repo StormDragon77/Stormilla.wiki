@@ -9,8 +9,8 @@
 * EMF Fixes (turns off models that don't work)
 * Continuity Fixes (turns off block properties the mod struggle with)
 * NotEnoughAnimations Lantern Fix (fixes the lantern being held sideways in air)
-* Vines Z-Fighting with Shaders (turns off the feature of vines going into neighboring blocks to not get cut off)
-* Dragon Egg Shaders Emissive (makes dragon egg look better with shaders that add an emissive to it)
+* Vines Z-Fighting with Shaders Fix (turns off the feature of vines going into neighboring blocks to not get cut off)
+* Dragon Egg Shaders Fix (makes dragon egg look better with shaders that add an emissive to it)
 ### Resource Packs
 * All custom item textures or item models that may interfere with other packs
 
