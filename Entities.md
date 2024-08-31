@@ -25,7 +25,7 @@
 * Zombified piglin's skin color changed to piglin's and wear torn piglin clothes, sometimes spawns with torn brute's clothes*
 
 # Hostile
-* Blaze remade to look more like breeze
+* Blaze remade to look more like breeze*
 * Cave spiders have green eyes and are pixel consistent*
 * Creepers have a new texture inspired by promotional art, charged texture is posterized
 * Elder guardian is pixel consistent, eyes are emissive*
