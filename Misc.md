@@ -34,6 +34,12 @@
 * Rain and snow are clearer
 * Sun made smaller to match moon size, glow made smoother to match sky gradients
 
+# Map Colors*
+* Deepslate is darker gray instead of light
+* Dripstone is dirt colored instead of near black
+* Grass and foliage are more accurate colors
+* Tuff is slightly darker than stone instead of near black
+
 # Overlays
 * Entity shadow is now lower resolution for pixel consistency (for around player sized entities)
 * Nausea screen overlay made smoother
