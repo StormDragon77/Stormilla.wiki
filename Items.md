@@ -2,7 +2,7 @@ General Note: palettes of specific materials have been made more consistent
 
 # Equipment
 * Arrow given flint tip and border, held by the middle part in 3rd person
-* Banner pattern items give unique textures
+* Banner pattern items have colored symbols
 * Bow's string made more like crossbows, when pulled back the arrow now has a feather
 * Broken elytra made more consistent to regular elytra
 * Buckets retextured, no longer uses outline for rim, lava is redish and powder snow is bluish
@@ -23,6 +23,7 @@ General Note: palettes of specific materials have been made more consistent
 * Knowledge book given new texture with bookmark
 * Lava in buckets looks more like the block
 * Lead made the same color as lead knot
+* Mace is 3D
 * Map changed to scroll. Rolled up when unused, unrolled when filled
 * Name tag is now blank and gains text when renamed*
 * Name tags change texture for easter egg names*
@@ -63,8 +64,8 @@ General Note: palettes of specific materials have been made more consistent
 * Stew's particles exclude bowl, all moved to same position
 
 # Ingredients
-* Blaze powder reshaded with new palette
-* Blaze rod given new texture that matches blaze's rod on entity, held by the middle part in 3rd person
+* Blaze powder retextured with new palette
+* Blaze and breeze rod given new texture that matches blaze's rod on entity, held by the middle part in 3rd person
 * Bone held by the middle part in 3rd person
 * Bonemeal palette made more similar to bone
 * Book given new texture
