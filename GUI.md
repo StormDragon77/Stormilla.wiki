@@ -17,6 +17,7 @@
 * Anvil hammer icon palette changed
 * Beacon pyramid icons tweaked
 * Brewing stand blaze rod updated
+* Crafter redstone arrow is now redstone colored when off
 * Delete icon in creative inventory is a trash can
 * Empty armor icons updated, helmet slot changed to helmet outline, off hand shield shape changed
 * Experience orbs in enchanting table changed
