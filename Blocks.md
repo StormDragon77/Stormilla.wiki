@@ -42,13 +42,14 @@ General Note: palettes of specific materials have been made more consistent
 * Candles have some of their textures tweaked
 * Cake with candle doesn't have big berry on it
 * Cartography table given better bottom texture
-* Cauldron's feet are simplified, inside given new texture
+* Cauldron's feet are simplified, inside given new texture, cauldrons with lava or powder snow change color
 * Chipped anvil is slightly less chipped
 * Chiseled bookshelves given numerous variants
 * Comparator has new texture
 * Composter given dirty acacia palette
+* Copper bulbs reshaded and design tweaked 
 * Crafting table has a better bottom texture and sides swapped places so same texture isn't next to itself
-* Doors have better side textures, lighting fix on right doors and ambient occlusion
+* Doors have better side textures, lighting fix on right doors and ambient occlusion, designs changed for: acacia, iron, jungle
 * Enchanting table's cloth tweaked
 * End portal frames are purple and made of obsidian, side lights up with eye in it, top redesigned, eye of ender texture is rounder
 * Farmland has new textures for different moisture levels, has side textures
@@ -69,7 +70,7 @@ General Note: palettes of specific materials have been made more consistent
 * Soul lantern has sides more like regular
 * Stonecutter wood parts use spruce log colors
 * Torches look likes sconces now, applies to other torches
-* Trapdoors have better side textures and lighting fix in different orientations
+* Trapdoors have better side textures and lighting fix in different orientations, handles removed from textures, designs changed for: acacia, copper, iron, jungle
 
 # Redstone
 * Buttons have unique textures instead of pasting the block texture onto them
@@ -141,6 +142,7 @@ General Note: palettes of specific materials have been made more consistent
 * Brain coral, gravel tweaked to tile better
 * Bricks and netherbricks now align
 * Chain connection tweaked, no longer cuts off at edge of grid
+* Chiseled copper reshaded
 * Chiseled sandstone and red sandstone given extra symbols
 * Cobweb is translucent*
 * Cut and chiseled sandstones have new bottom texture
