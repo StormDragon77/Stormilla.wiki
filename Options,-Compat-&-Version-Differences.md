@@ -14,7 +14,7 @@
 ### Resource Packs
 * All custom item textures or item models that may interfere with other packs
 
-# Version Differences
+# Version Differences (BTSC = behind the scenes change, this is to fix something that breaks)
 ### 1.20.2 
 * Old pixel consistent bat
 * Gray wolf variant replaces classic wolf
@@ -25,7 +25,19 @@
 * Gray wolf variant replaces classic wolf
 * 4 wolf variants that have a certain chance to appear per biome*
 * Create world tabs have deepslate background, header and footer are black
-### 1.20.5 - 1.21.1 (lastest)
+### 1.20.5 - 1.21.1
 * Classic wolf returns
 * Wolf variants are now variants of the new vanilla variants*, all variants gotten in previous versions will revert to pale (classic) wolves
 * Create world tabs, header and footer removed in favor of new translucent ones
+### 1.21.2 - 1.21.3
+* Mod emissive textures are no longer used for the blocks: redstone rails, brewing stand, nether fungi, repeaters, comparators, spawners, trial spawners, vaults, torches, soul torches, lightning rod, weeping vines
+* Old bundle texture is replaced (BTSC)
+* Arrow model replaced (BTSC)
+* Rabbit model tweaked to fix issue with feet (BTSC)
+### 1.21.4
+* Colormap adds pale garden
+* Brewing stand loses it's icons to the side due to empty slot icons finally becoming uniformly implemented
+* Lily pad item no longer has to use vanilla colormap
+* Magma cube texture replaced due to UV being changed on vanilla model (BTSC)
+* Bed blockstates changed due to vanilla changes (BTSC)
+* Spawn eggs no longer need custom made models
