@@ -1,4 +1,4 @@
-Some fixes include ones Mojang have decided they will not fix/add
+Some fixes include ones Mojang have decided they will not fix/add<br>
 Some links are dead due to the bug tracker's migration to a new host
 
 # Texture Issues
