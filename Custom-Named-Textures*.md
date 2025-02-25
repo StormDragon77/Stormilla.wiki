@@ -10,7 +10,7 @@ Custom names on the left and description on the right (SOME name tags are case s
 ### Entities
 * Pink Wither - Applies an updated pink wither skin from April Fools 2015 to the wither
 * Technoblade - Crowns a pig with a Stormilla version of Techno's crown
-* Pride Bees - Makes bees look like the pride flag they are named after <details><summary>All identities</summary>Ace, Asexual<br>Aro, Aromantic<br>Bi, Bisexual<br>Enby, Enbee, Non Binary (can also have dash or no space)<br>Gay, Mlm (men loving men)<br>Genderfluid<br>Lesbian, Lesbeean**<br>Pan, Pansexual<br>Pride, Rainbow<br>Trans, Transgender</details>
+* Pride Bees - Makes bees look like the pride flag they are named after <details><summary>All identities</summary>Ace, Asexual<br>Aro, Aromantic<br>Bi, Bisexual<br>Enby, Enbee, Non Binary (can also have dash or no space)<br>Gay, Mlm (men loving men)<br>Genderfluid<br>Lesbian, Lesbeean<br>Pan, Pansexual<br>Pride, Rainbow<br>Trans, Transgender</details>
 
 ### Armor
 * nvs, invisible - Makes armor invisible so you can see your skin
