@@ -14,7 +14,8 @@
 ### Resource Packs
 * All custom item textures or item models that may interfere with other packs
 
-# Version Differences (BTSC = behind the scenes change, this is to fix something that breaks)
+# Version Differences 
+## (BTSC = behind the scenes change, this is to fix something that breaks)
 ### 1.20.2 
 * Old pixel consistent bat
 * Gray wolf variant replaces classic wolf
