@@ -4,7 +4,6 @@
 * CIT armor like minimal, crowns
 * Better boss bars
 * Center items in inventory
-* Unique debug stick texture
 * Update old mobs models and textures like farm animals and dragon
 * Fix all z-fighting issues
 * More biome water colors
@@ -19,7 +18,6 @@
 * Animate some particles
 * Give flat block items custom sprites
 * Fresh Animations compat addon
-* Camo creepers
 * Give all redstone components a powered texture
 * Piglin brutes looking more different from piglins
-* Improve items: bottles, chain, feather, banner pattern, foods, lanterns
+* Improve items: bottles, chain, feather, foods
