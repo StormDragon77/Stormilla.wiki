@@ -1,4 +1,5 @@
 Some fixes include ones Mojang have decided they will not fix/add
+Some links are dead due to the bug tracker's migration to a new host
 
 # Texture Issues
 * https://bugs.mojang.com/browse/MC-94874 - Acacia sapling texture doesn't match acacia log color
@@ -83,6 +84,7 @@ Some fixes include ones Mojang have decided they will not fix/add
 * https://bugs.mojang.com/browse/MC-161583 - Putting an item frame with an anvil on the item frame on the same block as where a torch is causes Z-Fighting
 * https://bugs.mojang.com/browse/MC-97902 - Severe z-fighting inside snow golem
 * https://bugs.mojang.com/browse/MC-225398 - Shulker in minecart or some minecart variation will be outside the minecart when looking from the right angle
+* No link I can find so I'll report later - Skeleton and wither skeleton skull inside z-fights when on the side of blocks
 * https://bugs.mojang.com/browse/MC-195694 - Small Z-Fighting on saddled Skeleton Horse
 * https://bugs.mojang.com/browse/MC-192680 - Spider Z-fighting between parts of body, and legs
 * https://bugs.mojang.com/browse/MC-226087 - Summoning two shulker next to each other will cause z-fighting
@@ -94,6 +96,7 @@ Some fixes include ones Mojang have decided they will not fix/add
 * https://bugs.mojang.com/browse/MC-255088 - Z-fighting can be seen at long distances when the handles of boat oars intersect their blades
 * https://bugs.mojang.com/browse/MC-254069 - Z-fighting can be seen at some distances when fire is present on the sides of blocks
 * https://bugs.mojang.com/browse/MC-250273 - Z-fighting can be seen on cows, mooshrooms, and pigs when their legs intersect their bodies
+* https://bugs.mojang.com/browse/MC-248782 - Z-fighting can be seen on the necks of entities wearing custom player heads
 * https://bugs.mojang.com/browse/MC-199048 - Z-fighting in boats next to blocks with a certain height difference
 * https://bugs.mojang.com/browse/MC-261771 - Z-fighting occurs on chickens' feet from some angles when entity shadows are enabled
 * https://bugs.mojang.com/browse/MC-205114 - Z-fighting on hanging bat
