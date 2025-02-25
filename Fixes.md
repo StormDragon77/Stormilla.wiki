@@ -84,7 +84,7 @@ Some links are dead due to the bug tracker's migration to a new host
 * https://bugs.mojang.com/browse/MC-161583 - Putting an item frame with an anvil on the item frame on the same block as where a torch is causes Z-Fighting
 * https://bugs.mojang.com/browse/MC-97902 - Severe z-fighting inside snow golem
 * https://bugs.mojang.com/browse/MC-225398 - Shulker in minecart or some minecart variation will be outside the minecart when looking from the right angle
-* No link I can find so I'll report later - Skeleton and wither skeleton skull inside z-fights when on the side of blocks
+* No report I can find so I'll report later - Skeleton and wither skeleton skull inside z-fights when on the side of blocks
 * https://bugs.mojang.com/browse/MC-195694 - Small Z-Fighting on saddled Skeleton Horse
 * https://bugs.mojang.com/browse/MC-192680 - Spider Z-fighting between parts of body, and legs
 * https://bugs.mojang.com/browse/MC-226087 - Summoning two shulker next to each other will cause z-fighting
