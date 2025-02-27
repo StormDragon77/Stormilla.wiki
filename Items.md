@@ -6,7 +6,7 @@ General Note: palettes of specific materials have been made more consistent
 * Bow's string made more like crossbows, when pulled back the arrow now has a feather
 * Broken elytra made more consistent to regular elytra
 * Buckets retextured, no longer uses outline for rim, lava is redish and powder snow is bluish
-* Bundle is now brown and rope is lead colored
+* Bundle is now brown and rope is lead colored, brown bundle is more brown but still different from regular bundle
 * Carrot on carrot on a stick changed to look carrot-like
 * Clock given more naturally colored sky and celestial bodies
 * Crossbow colored like dark oak, loaded crossbow's arrow now has the feather
@@ -22,10 +22,10 @@ General Note: palettes of specific materials have been made more consistent
 * Invisible armor gains a mirror icon in the top left*
 * Knowledge book given new texture with bookmark
 * Lava in buckets looks more like the block
-* Lead made the same color as lead knot
+* Lead made the same color as lead knot, held better in 3rd person
 * Mace is 3D
 * Map changed to scroll. Rolled up when unused, unrolled when filled
-* Name tag is now blank and gains text when renamed*
+* Name tag is now blank and gains text when renamed*, held better in 3rd person
 * Name tags change texture for easter egg names*
 * Netherite armor looks more like it does on the player
 * Saddles made brown
@@ -45,10 +45,11 @@ General Note: palettes of specific materials have been made more consistent
 * Written books given new texture
 
 # Consumables
-* Apple and golden apple tweaked
+* Apple and golden apple reshaded and given a leaf
 * Beetroot given leaves, particle lacks leaves
 * Bowls retextured, no longer uses outline for rim
 * Cake made square shaped
+* Carrots are held better in 3rd person
 * Chorus fruit and popped chorus fruit given a consistent palette
 * Cooked porkchop given new texture that is more orangey
 * Cookie made flatter and light brown instead of orange
@@ -78,7 +79,9 @@ General Note: palettes of specific materials have been made more consistent
 * Glow ink sac posterized
 * Glowstone given unique texture
 * Gunpowder given unique texture
+* Ink sac tweaked
 * Iron nugget changed to sideways gold nugget with iron palette
+* Kelp made more green
 * Leather made brown
 * Magma cream recolored
 * Netherwart given new texture, looks like a clump of the crop
@@ -136,11 +139,11 @@ General Note: palettes of specific materials have been made more consistent
 * Infested stone blocks now have a silverfish icon over them
 * Iron bars changed to not fill entire slot in inventory
 * Item frames given new texture, made more square, iron sword looks more like the item
-* Lanterns and soul lanterns are animated and emissive*, held by the chain in 3rd person
+* Lanterns and soul lanterns have unique, animated, diagonal item textures, are emissive*, held by the chain in 3rd person
 * Lectern in inventory is now facing the same way as other blocks
 * Lever looks more like the block
 * Light block reshaded, icons have minor tweak to text
-* Lightning rod given 2D sprite
+* Lightning rod given 2D, diagonal sprite
 * Painting changed to a square shape, paintings with a predetermined variant show that variant as it's sprite*
 * Pressure plates given 2D sprite
 * Repeater and comparator are more accurate to their blocks
@@ -161,12 +164,13 @@ General Note: palettes of specific materials have been made more consistent
 * Axolotl bucket now have unique textures so you can tell what color it is*
 * Blocks in fox's mouth no longer stick out a bit on the left
 * Boats and chest boats given new textures that are more square
+* Debug stick given unique wrench texture
 * Disc 11 is more intact
 * Disc shading made consistent and many center parts have been recolored
 * End crystal item made more slanted instead of straight
 * Frogspawn given better item texture
 * Furnace, TNT and command block minecart's miscolored borders fixed
-* Heads face forward in inventory (except dragon)
+* Heads face forward in hand
 * Items no longer float in hand in 3rd person
 * Minecarts and variants palettes changed
 * Spawn eggs all given unique textures that look like the mobs
