@@ -1,6 +1,6 @@
 # Passive
 * Cat's eyes are all consistent now, tuxedo cat has actual shading in black areas of fur, collars match wolves'
-* Chicken given tail, smaller beak and comb (the red thing on head)*, baby chickens are chicks\*, vanilla texture tweaked
+* Chicken given tail, smaller beak and comb (the red thing on head) and lean forward slightly*, baby chickens are chicks\*, vanilla texture tweaked
 * Cow spots no longer abruptly end at edge of faces, remodeled with snout, animated tail, ears and larger horns while having 6 variants that appear in all biomes* , babies no longer have horns\*
 * Donkey's, mule's, llama's chests changed to bag
 * Horse's black dots pattern changed to not be on legs
@@ -27,10 +27,10 @@
 # Hostile
 * Blaze remade to look more like breeze*
 * Cave spiders have green eyes and are pixel consistent*
-* Creepers have a new texture inspired by promotional art, charged texture is posterized
+* Creepers now camouflage with their environment*, lots of variants are based on common ground blocks in different biomes and areas*, their vanilla texture is the jungle variant which is inspired by promotional art's cleaner creepers, charged creepers have a unique texture with a glowing face*, charged texture is posterized and cyan
 * Elder guardian is pixel consistent, eyes are emissive*
 * Endermite looks more like a mite or beetle, has pincers and legs*
-* Ghast is pixel consistent, has emissive*
+* Ghast is pixel consistent and reshaded, has emissive*
 * Guardian have 2D pupils, eyes are emissive*
 * Hoglins that are babies don't have tusks
 * Illagers have their nose changed
