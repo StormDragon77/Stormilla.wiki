@@ -17,6 +17,7 @@
 * Bad omen's axes recolored
 * Darkness has a light border for better visibility
 * Fire resistance has a new palette on the fire part
+* Glowing depicts a group of creepers with 1 glowing
 * Haste has a new palette
 * Health boost looks like hud hearts
 * Hunger looks like hunger effect hud hunger haunch
